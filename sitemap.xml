@@ -476,10 +476,10 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url><loc>https://timlabs.online/zhivoj-ofis/</loc><lastmod>2026-11-28</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://timlabs.online/partners/</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://timlabs.online/partners/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1162,5 +1162,9 @@
 <url>
     <loc>https://timlabs.online/journal/muzey-kosmonavtiki-v-kislovodske-kak-splanirovat-vizit/</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
