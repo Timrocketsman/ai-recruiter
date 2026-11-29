@@ -852,7 +852,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/</loc>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/vechernyaya-progulka/cover.jpg</image:loc><image:title>Статьи MARAFDY: тело, массаж, восстановление</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.jpg</image:loc><image:title>Статьи MARAFDY: тело, массаж, восстановление</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.webp</image:loc><image:title>Окно номера с чашкой чая и пледом, за окном заснеженный парк и горы на закате</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/vechernyaya-progulka/cover.webp</image:loc><image:title>Пустая осенняя аллея с фонарями и скамейкой; вдали горы.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/obedennyy-pereryv/cover.webp</image:loc><image:title>Пустая скамейка с чашкой под деревом с жёлтой листвой; вдали горы.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/utrennyaya-rastyazhka/cover.webp</image:loc><image:title>Кровать с откинутым одеялом у окна, утренний свет на деревянном полу, за окном горы</image:title></image:image>
@@ -940,6 +941,11 @@
     <loc>https://timlabs.online/partners/marafdy/kislovodsk-v-noyabre/</loc>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-v-noyabre/cover.jpg</image:loc><image:title>Кисловодск в ноябре: что проверить перед поездкой и каждой прогулкой | MARAFDY</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-v-noyabre/cover.webp</image:loc><image:title>Пустая аллея курортного парка с опавшими листьями и фонарём, вдали горы в вечерней дымке</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/</loc>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.jpg</image:loc><image:title>Кисловодск зимой: оставить в поездке незанятое время | MARAFDY</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.webp</image:loc><image:title>Окно номера с чашкой чая и пледом, за окном заснеженный парк и горы на закате</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/massazh-dlya-muzhchin/</loc>
