@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Как проверить протокол встречи, составленный нейросетью</title>
+<meta content="Как сверить решения, исполнителей и сроки в протоколе от нейросети. На примере одной встречи покажем, как найти пропущенные поручения." name="description"/>
+<link href="https://timlabs.online/journal/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu/" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Как проверить протокол встречи, составленный нейросетью" property="og:title"/>
+<meta content="Как сверить решения, исполнителей и сроки в протоколе от нейросети. На примере одной встречи покажем, как найти пропущенные поручения." property="og:description"/>
+<meta content="https://timlabs.online/journal/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu/" property="og:url"/>
+<meta content="https://timlabs.online/media/covers/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu.jpg" property="og:image"/>
+<meta content="ru_RU" property="og:locale"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "TimLabs", "item": "https://timlabs.online/"}, {"@type": "ListItem", "position": 2, "name": "Журнал", "item": "https://timlabs.online/journal/"}, {"@type": "ListItem", "position": 3, "name": "Как проверить протокол встречи, составленный нейросетью", "item": "https://timlabs.online/journal/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu/"}]}, {"@type": "BlogPosting", "headline": "Как проверить протокол встречи, составленный нейросетью", "description": "Как сверить решения, исполнителей и сроки в протоколе от нейросети. На примере одной встречи покажем, как найти пропущенные поручения.", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Person", "name": "Тимур Гуцев", "url": "https://timlabs.online/ob-avtore/", "@id": "https://timlabs.online/#tim", "alternateName": ["Тим", "Тим Рокетс", "Tim Rockets"]}, "publisher": {"@type": "Organization", "name": "TimLabs", "url": "https://timlabs.online/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://timlabs.online/journal/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu/"}, "url": "https://timlabs.online/journal/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu/", "inLanguage": "ru-RU"}, {"@type": "FAQPage", "mainEntity": []}]}</script>
+<meta content="#07090F" media="(prefers-color-scheme: dark)" name="theme-color"/><meta content="#F2F4F8" media="(prefers-color-scheme: light)" name="theme-color"/>
+<script>(function(){try{var t=localStorage.getItem("tl-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: light)").matches)document.documentElement.classList.add("auto-light")}catch(e){}})();</script>
+<link as="font" crossorigin="" href="/assets/fonts/onest-cyr.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="/assets/fonts/corm-cyr-500i.woff2" rel="preload" type="font/woff2"/>
+<link href="/assets/tl-paper.css?v=e23f652ff9" rel="stylesheet"/>
+<link href="/assets/tl-journal.css?v=ec533f7c22" rel="stylesheet"/>
+<link href="https://timlabs.online/rss.xml" rel="alternate" title="Журнал «Компас» — TimLabs" type="application/rss+xml"/>
+<meta content="tAtj2hMOM3A8GzQSXbMzsOkm1fj0nB1HPVo3NoSjCQwXxMMMTYBdprczNxOyhLMI" name="zen-verification"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style id="timlabs-frame-guard">html.tl-framed body{display:none!important}</style>
+<script data-tl-frame="2">if(self!==top){document.documentElement.classList.add("tl-framed");try{top.location.replace(self.location.href)}catch(e){}}</script>
+
+<meta name="twitter:card" content="summary_large_image"><!--tl-space-head-v1--><style id="tl-space-theme">/* TimLabs perspective drawing. Only the two drawing planes move. */
+body:has(>.tl-space){isolation:isolate}
+body:has(>.tl-space)::before{display:none}
+.tl-space{
+  --city-wash:#172434;
+  --city-strength:.91;
+  position:fixed;inset:0;z-index:-1;overflow:hidden;contain:strict;pointer-events:none;
+  background:radial-gradient(ellipse 74% 62% at 99% 58%,var(--city-wash),transparent);
+}
+@media(prefers-color-scheme:light){
+  :root:not([data-theme]) .tl-space{--city-wash:#e1e8ef;--city-strength:.78}
+}
+:root[data-theme=light] .tl-space,:root.auto-light:not([data-theme]) .tl-space{
+  --city-wash:#e1e8ef;--city-strength:.78
+}
+.tl-space-far{--city-drawing:url("/media/studio/tl-city-ground-v2.webp")}
+.tl-space-format{--city-drawing:url("/media/studio/tl-city-buildings-v2.webp")}
+.tl-space-ready :is(.tl-space-far,.tl-space-format){
+  position:absolute;inset:-7%;
+  background:#6887a5;mask:var(--city-drawing) 57% 54%/cover no-repeat;
+  opacity:var(--city-strength);
+  transform-origin:64% 47%;
+}
+.tl-space-ready .tl-space-far{opacity:calc(var(--city-strength) * .65)}
+.tl-space[data-tone=quiet]{background:none}
+.tl-space[data-tone=quiet] .tl-space-glint{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,var(--paper) 16% 84%,transparent);
+}
+.tl-space[data-tone=quiet] :is(.tl-space-far,.tl-space-format){opacity:.3}
+.tl-space-control{
+  min-height:44px;padding:0 8px;
+  color:var(--ink-2,#abb5c7);background:transparent;border:1px solid transparent;
+  border-radius:8px;font:500 13px/1.25 var(--sans,system-ui);text-decoration:underline;text-underline-offset:4px;
+  cursor:pointer;
+}
+.tl-space-control:hover{border-color:var(--line-2)}
+@media(max-width:767px){
+  .tl-space-ready :is(.tl-space-far,.tl-space-format){
+    inset:-5% -10%;mask-size:auto 74%;mask-position:68% 72%;
+    opacity:calc(var(--city-strength) * .83)
+  }
+  .tl-space-ready .tl-space-far{opacity:calc(var(--city-strength) * .51)}
+  .tl-space[data-tone=quiet] :is(.tl-space-far,.tl-space-format,.tl-space-glint){display:none}
+}
+@media(forced-colors:active),print{
+  .tl-space,.tl-space-control{display:none!important}
+}
+
+/* TimLabs actions: cyan / violet light and a compact, physical control surface. */
+body:has(>.tl-space){
+  --tl-action-fill:#185b9d;
+  --tl-action-bg:linear-gradient(115deg,var(--tl-action-fill),#294b98 52%,#5336a0);
+  --tl-action-edge:linear-gradient(112deg,#76c6fb,#807dca 53%,#b496ff);
+  --tl-action-ink:#f9fbff;
+  --tl-action-depth:inset 0 1px #d3e9ff55,0 2px 0 #1019309e,0 5px 12px -7px #000a;
+  --tl-action-radius:8px;
+  --tl-action-highlight:#8acbfc;
+  --tl-action-violet:#a593ff;
+  --tl-picker-blue:#2289f027;
+  --tl-picker-violet:#8050e827;
+  --tl-picker-selected:linear-gradient(112deg,#173751,#25234b);
+}
+:root:is([data-theme=light],.auto-light:not([data-theme])) body:has(>.tl-space){
+  --tl-action-highlight:#245c90;
+  --tl-action-violet:#6242a4;
+  --tl-picker-blue:#69bfff35;
+  --tl-picker-violet:#b39aff32;
+  --tl-picker-selected:linear-gradient(112deg,#e4f2fe,#efe8ff);
+}
+html body:has(>.tl-space) :is(.pp-btn,.btn,a.p,a.gd-go,.hub-cta a:first-child,.tl-go a.live,#tl-consent .tl-ok,.bar button,.sh-add,.chip.main){
+  --tl-face:var(--tl-action-bg) padding-box,var(--tl-action-edge) border-box;
+  --tl-face-ink:var(--tl-action-ink);
+  --tl-face-depth:var(--tl-action-depth);
+  --accent-ink:var(--tl-face-ink);
+  min-height:44px;
+  background:var(--tl-face)!important;color:var(--tl-face-ink)!important;
+  border:1px solid transparent!important;border-radius:var(--tl-action-radius)!important;
+  box-shadow:var(--tl-face-depth)!important;
+}
+html body:has(>.tl-space) :is(.pp-btn,.btn,a.p,a.gd-go,.hub-cta a:first-child,.tl-go a.live,#tl-consent .tl-ok,.bar button,.sh-add,.chip.main):where(.line,.ink,.sec,.ghost,.secondary,.tg,.max){
+  --tl-face:linear-gradient(transparent,transparent);
+  --tl-face-ink:var(--ink);
+  --tl-face-depth:inset 0 0 0 1px var(--line-2);
+}
+html body:has(>.tl-space) :is(.pp-btn,.sh-add){padding:8px 13px}
+html body:has(>.tl-space) .sh-add{width:auto;max-width:100%}
+html body:has(>.tl-space) .tls>a{
+  display:inline-flex;align-items:center;min-height:44px;padding:0 2px!important;
+  background:none!important;color:var(--tl-action-highlight)!important;
+  border-radius:4px!important;text-decoration:underline!important;text-underline-offset:4px;
+}
+body:has(>.tl-space) .sh-chip[aria-current=true]{
+  background:var(--tl-picker-selected)!important;color:var(--ink)!important;
+  border-color:color-mix(in srgb,var(--tl-action-highlight) 52%,var(--bone));
+}
+html body #tl-podbor[data-picker=compact]{
+  padding:clamp(16px,3vw,26px)!important;border-radius:16px!important;
+  background:radial-gradient(ellipse at 0 0,var(--tl-picker-blue,transparent),transparent 64%),
+    radial-gradient(ellipse at 100% 0,var(--tl-picker-violet,transparent),transparent 64%),var(--bone)!important;
+  box-shadow:inset 0 1px var(--line-2),0 12px 22px -20px #000a!important;
+  scroll-margin-top:80px;
+}
+html body #tl-podbor[data-picker=compact] h2{font:650 clamp(22px,3vw,31px)/1.14 var(--sans)!important;letter-spacing:-.04em;margin:0}
+#tl-podbor[data-picker=compact] .tlp-intro{margin:5px 0 13px;color:var(--mute);font-size:.89rem}
+#tl-podbor[data-picker=compact] .tl-home-picker[open] summary{margin-bottom:10px;padding-bottom:8px}
+#tl-podbor[data-picker=compact] .tl-home-picker[open] .tlp-intro{margin-bottom:0}
+#tl-podbor[data-picker=compact] fieldset{min-width:0;margin:0;padding:0;border:0}
+html body #tl-podbor[data-picker=compact] :is(legend,.tlp-selects label){
+  color:var(--ink);letter-spacing:0;text-transform:none;font:620 13px/1.35 var(--sans)!important;
+}
+#tl-podbor[data-picker=compact] legend{margin-bottom:3px}
+#tl-podbor[data-picker=compact] .tlp-ch,#tl-podbor[data-picker=compact] .tlp-go{display:flex;flex-wrap:wrap;gap:0 7px}
+#tl-podbor[data-picker=compact] .tlp-ch label{
+  position:relative;display:inline-flex;align-items:center;min-height:44px;cursor:pointer;perspective:420px;
+}
+#tl-podbor[data-picker=compact] .tlp-ch input{position:absolute;inset:0;opacity:0;margin:0;cursor:inherit}
+html body #tl-podbor[data-picker=compact] :is(.tlp-ch label>span,.tlp-go a>span){
+  display:inline-flex;align-items:center;gap:6px;min-height:35px;padding:5px 10px;line-height:1.2;
+  border:1px solid var(--line-2);border-radius:var(--tl-action-radius,8px);
+  background:var(--paper-2);color:var(--ink);box-shadow:inset 0 1px var(--line);
+  font:600 13px/1.2 var(--sans);pointer-events:none;
+}
+html body #tl-podbor[data-picker=compact] .tlp-ch input:checked+span{
+  border-color:transparent!important;background:var(--tl-picker-selected,#193551) padding-box,
+    var(--tl-action-edge,#6cb6efa0) border-box!important;color:var(--ink)!important;
+}
+#tl-podbor[data-picker=compact] .tlp-ch input:focus-visible+span{
+  outline:2px solid var(--tl-action-highlight,var(--accent));outline-offset:2px;
+}
+#tl-podbor[data-picker=compact] .tlp-selects{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:510px;margin:8px 0 10px;
+}
+#tl-podbor[data-picker=compact] .tlp-selects label{display:grid;gap:4px;min-width:0}
+#tl-podbor[data-picker=compact] select{
+  min-height:44px;min-width:0;width:100%;margin:0;padding:0 6px;
+  background:var(--paper-2);color:var(--ink);border:1px solid var(--line-2);
+  border-radius:8px;font:500 14px/1.3 var(--sans);cursor:pointer;
+}
+#tl-podbor[data-picker=compact] .tlp-go{padding-top:5px;border-top:1px solid var(--line)}
+html body #tl-podbor[data-picker=compact] .tlp-go a{
+  flex:0 1 auto;display:inline-flex;align-items:center;min-height:44px;padding:0 1px;border:0!important;
+  background:none!important;color:var(--tl-action-ink,var(--ink))!important;
+  border-radius:8px!important;text-decoration:none!important;perspective:420px;
+}
+html body #tl-podbor[data-picker=compact] .tlp-go a.tlp-main>span{
+  background:var(--tl-action-bg,#185b9d) padding-box,var(--tl-action-edge,#6cb6ef) border-box;
+  border-color:transparent;color:var(--tl-action-ink,#fff);box-shadow:var(--tl-action-depth,none);
+}
+html body #tl-podbor[data-picker=compact] .tlp-go a[data-tlp=ask]{
+  padding-inline:5px;color:var(--tl-action-highlight,var(--accent))!important;
+  text-decoration:underline!important;text-underline-offset:3px;font-size:13px;font-weight:600;
+}
+#tl-podbor[data-picker=compact] small{display:block;margin:4px 0 0;color:var(--mute);font-size:12px;line-height:1.4}
+/* TimLabs showcase controls, media playback and selected tabs. */
+html body.ps-show:has(>.tl-space) .chip:not(.main){
+  min-height:44px;border-radius:var(--tl-action-radius);
+  background:transparent;color:var(--ink)!important;
+}
+html body:has(>.tl-space) :is(.pj-tab[aria-selected=true],.zo-mode button[aria-pressed=true]){
+  background:var(--tl-picker-selected)!important;color:var(--ink)!important;
+  border-color:color-mix(in srgb,var(--tl-action-highlight) 60%,var(--line-2));
+}
+html body:has(>.tl-space) .pj-tab{min-height:44px}
+html body:has(>.tl-space) .pl-ic{
+  background:var(--tl-action-bg) padding-box,var(--tl-action-edge) border-box!important;
+  border:1px solid transparent;box-shadow:inset 0 1px #ffffff4d;
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  html body:has(>.tl-space) .pl-ic{transition:transform 160ms var(--ease-out)}
+  html body:has(>.tl-space) .pl:hover .pl-ic{transform:perspective(240px) translateZ(10px) rotateX(8deg)}
+}
+@media(max-width:520px){
+  #tl-podbor[data-picker=compact] .tlp-ch,#tl-podbor[data-picker=compact] .tlp-go{column-gap:5px}
+  html body #tl-podbor[data-picker=compact] :is(.tlp-ch label>span,.tlp-go a>span){padding-inline:8px}
+}
+@media(max-width:374px){
+  #tl-podbor[data-picker=compact] select{font-size:13px;padding-inline:4px}
+}
+@media(hover:hover) and (pointer:fine){
+  html body:has(>.tl-space) :is(.pp-btn,.btn,a.p,a.gd-go,.hub-cta a:first-child,.tl-go a.live,#tl-consent .tl-ok,.bar button,.sh-add,.chip.main):hover:not(:disabled),
+  #tl-podbor[data-picker=compact] :is(.tlp-ch label,.tlp-go a):hover>span{
+    transform:perspective(420px) translate3d(0,-2px,6px) rotateX(7deg);
+  }
+  #tl-podbor[data-picker=compact] :is(.tlp-ch label,.tlp-go a)>span{
+    transition:transform 160ms var(--ease-out),box-shadow 160ms ease;
+  }
+  html body:has(>.tl-space) :is(.pp-btn,.btn,.sh-add,.chip.main):hover:not(:disabled),
+  html body #tl-podbor[data-picker=compact] .tlp-go .tlp-main:hover>span{
+    box-shadow:inset 0 1px #cde8ff91,0 4px 0 #20264aab,0 9px 16px -9px #557be7b0!important;
+  }
+  html body:has(>.tl-space) .tls>a:hover{color:var(--tl-action-violet)!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body:has(>.tl-space) :is(.pp-btn,.btn,a.p,a.gd-go,.hub-cta a:first-child,.tl-go a.live,#tl-consent .tl-ok,.bar button,.sh-add,.chip.main),
+  html body #tl-podbor[data-picker=compact] :is(.tlp-ch label,.tlp-go a)>span{
+    transform:none!important;transition:none!important;
+  }
+}
+@media(forced-colors:active){
+  html body:has(>.tl-space) :is(.pp-btn,.btn,.sh-add,.chip.main),html body #tl-podbor[data-picker=compact] :is(.tlp-ch label,.tlp-go a)>span{
+    border-color:ButtonText!important;box-shadow:none!important;
+  }
+}
+</style><script src="/assets/tl-space-v1.js?v=d964f4d642" defer></script><!--/tl-space-head-v1--></head>
+<body><!--tl-space-body-v1--><div class="tl-space" data-tone="quiet" aria-hidden="true"><span class="tl-space-far"></span><span class="tl-space-format"></span><span class="tl-space-glint"></span></div><!--/tl-space-body-v1-->
+<div aria-hidden="true" class="pj-progress"></div><header class="pp-top"><div class="pp-wrap"><a class="pp-logo" href="/" aria-label="TimLabs — на главную">TimLabs <i>проводник</i></a><nav class="pp-nav" aria-label="Разделы"><a href="/journal/">Журнал «Компас»</a><a href="/#put">Направления</a><a href="/#mastera">Мастера</a><a href="/ii-avtomatizaciya/">ИИ-автоматизация</a><a href="/magazin/">Магазин</a><a class="pp-btn" href="/#tl-podbor">Подобрать мастера</a><button class="pp-theme" type="button" aria-label="Переключить тему: день или ночь" title="День / ночь"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></nav><button class="pp-theme pp-theme-m" type="button" aria-label="Переключить тему: день или ночь" title="День / ночь"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><details class="pp-menu"><summary>Меню</summary><div class="pp-drop"><a href="/journal/">Журнал «Компас»</a><a href="/#put">Направления</a><a href="/#tl-podbor">Подобрать мастера</a><a href="/#mastera">Мастера</a><a href="/ii-avtomatizaciya/">ИИ-автоматизация</a><a href="/magazin/">Магазин</a><a href="/#svyaz">Написать мне</a></div></details></div></header>
+<main class="pa">
+<nav aria-label="Хлебные крошки" class="crumb"><a href="/">ТимЛабс</a> › <a href="/journal/">Журнал</a> › ИИ-автоматизация</nav>
+<header class="hero">
+<div class="eyebrow">ИИ-автоматизация</div>
+<h1>Как проверить протокол встречи, составленный нейросетью</h1>
+<p class="lead">В окне видеозвонка уже никого. На экране осталась строка из автоматического протокола: «Запускаем страницу в пятницу, Ольга отвечает за публикацию». На встрече пятницу называли. Ольга тоже говорила о странице. Она просила прислать ей макет к пятнице, чтобы успеть его посмотреть. Пересказ превратил её просьбу в обещание выпустить страницу.</p>
+<div class="byline"><a class="author" href="/ob-avtore/" rel="author">Тимур Гуцев</a><time datetime="2026-11-29">2026-11-29</time></div>
+<figure class="cover"><picture><source sizes="(max-width:900px) 100vw, 40vw" srcset="/media/covers/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu-800.webp 800w, /media/covers/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu.webp 1200w" type="image/webp"/><img alt="Иллюстрация к статье «Как проверить протокол встречи, составленный нейросетью»" decoding="async" fetchpriority="high" height="630" src="/media/covers/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu-800.webp" width="1200"/></picture><figcaption>Иллюстрация создана с помощью ИИ; показано условное пространство.</figcaption></figure></header>
+<nav aria-label="Оглавление" class="toc">
+<div class="toc-title">Содержание</div>
+<ol><li><a href="#s1">Где в разговоре приняли решение</a></li><li><a href="#s2">Кто что обещал и к какому сроку</a></li><li><a href="#s3">Что пропало из короткого пересказа</a></li><li><a href="#s4">Что отправить участникам</a></li></ol>
+</nav>
+<article>
+<p>Я бы начал со строк, по которым кто-то будет действовать. Найдите исходную реплику для каждого решения, поручения и срока. Затем пройдите по повестке и проверьте, какие договорённости выпали из пересказа. Возьмём одну вымышленную встречу о запуске страницы.</p>
+<section class="article" id="s1"><h2>Где в разговоре приняли решение</h2><p>Сначала найдите место, где участники договорились, и прочитайте несколько реплик после него. В условной встрече Андрей предлагает открыть страницу в пятницу. Ольга просит прислать ей макет к пятнице на просмотр. В конце Андрей говорит: «В пятницу смотрим макет. Дату публикации выберем, когда проверим форму». В протоколе это две строки: «Просмотр макета — в пятницу» и «К выбору даты публикации вернёмся после проверки формы». Графа с датой публикации пока остаётся пустой.</p>
+<p>Если в расшифровке есть поиск, введите «пятниц» или «форм». Откройте все совпадения вокруг спорной строки, включая конец встречи. Предложение часто звучит в самом начале обсуждения, а решение появляется после разговора о сроках и ограничениях. Когда доступна запись, переслушайте фрагмент, в котором расшифровка теряет оговорку или плохо различает голоса. Если запись расходится с чатом, где позже согласовали другую дату, укажите, когда появилась новая договорённость.</p>
+<p>Я держал бы рядом три коротких раздела: «Решили», «Поручили» и «Осталось выяснить». К последнему разделу в нашем примере относится дата запуска. К нему же попадёт вопрос, кто даст согласование после просмотра, если на встрече этот человек не назван. Microsoft прямо просит проверять итоги, подготовленные Copilot для Teams: сгенерированное содержание может быть ошибочным. <a data-editorial-source="true" href="https://support.microsoft.com/en-gb/teams/meetings-events/recap-a-teams-meeting" rel="noopener">Справка Microsoft о подведении итогов встречи</a></p></section>
+<section class="article" id="s2"><h2>Кто что обещал и к какому сроку</h2><p>Для каждого поручения выпишите исполнителя, ожидаемый результат и срок. В разговоре о странице Ольга говорит: «Пришлите мне макет к пятнице», а Денис отвечает: «Я пришлю в четверг к четырём». Ольга получает макет. Денис его отправляет. В черновике протокола могла остаться только фраза «Ольга, готовность к пятнице». По ней легко поручить работу получателю и дать ему чужой срок.</p>
+<p>Запись для команды могла бы выглядеть так: «Денис отправит Ольге ссылку на макет в четверг до 16:00». Перед рассылкой укажите календарную дату, чтобы в понедельник слово «четверг» по-прежнему указывало на нужный день. Добавляйте часовой пояс, когда он согласован или однозначно следует из общего календаря. Если «к четырём» для участников из разных городов допускает два толкования, задайте короткий вопрос и оставьте время на уточнении.</p>
+<p>Сохраните условия, которые меняют объём работы. Допустим, дизайнер говорит: «Если юрист подтвердит текст до обеда, вечером загружу макет с новым заголовком». В такой строке полезно оставить и условие, и человека, от которого ждут ответа. Если время ответа юридической команды никто не согласовал, из фразы не следует отдельное поручение юристу «подтвердить до обеда».</p>
+<p>Ссылка на фрагмент записи или номер реплики пригодятся во внутренней версии. Если появится спор о сроке, участник сможет перейти прямо к нужному месту. В рассылку ссылку включайте, если у всех её получателей есть доступ к записи. Решение об отправке протокола и его точной версии можно устроить по тому же принципу, что и для других сообщений команды. <a href="https://timlabs.online/journal/ruchnoe-podtverzhdenie-deystviy-ii-agenta/">Как устроить ручное подтверждение действий ИИ-агента</a></p></section>
+<section class="article" id="s3"><h2>Что пропало из короткого пересказа</h2><p>Проверенный список может быть точным и всё равно неполным. В нашей встрече к финалу уже обсуждают картинку на странице. Между делом Денис обещает снять старую форму с тестового адреса после проверки новой. В разделе с поручениями этой строки нет. Сколько ни сверяй фамилию Ольги и дату пятницы, пропавшее действие в готовом тексте не появится.</p>
+<p>Я бы открыл повестку и прошёл по её пунктам. У каждого оставил бы отметку: решение, поручение, открытый вопрос или «обсудили без действий». Потом посмотрел бы финальные минуты, чат встречи и собственные заметки. Поиск по «беру», «пришлю», «до» и фамилиям участников помогает найти места для ручной сверки. Поручение про старую форму в примере стоит записать с условием «после проверки новой». Если в разговоре не сказали, кто проводит проверку, заведите открытый вопрос рядом.</p>
+<p>Когда доступен только автоматический пересказ, попросите участников проверить конкретные строки. Например: «Денис, запись про снятие тестовой формы верна? Кто подтверждает, что новая прошла проверку?» Если непонятно, где кончился разговор о вариантах и началось решение, напишите так и укажите, у кого уточняете. В протоколе, по которому уже собираются работать, этот вопрос должен быть виден до раздачи задач.</p>
+<p>Проверьте и решения отложить работу. Допустим, в повестке был вопрос о письме клиентам, а в конце встречи Ольга сказала: «Рассылку оставляем до согласования даты запуска». В списке задач на сегодня письма закономерно нет. В разделе решений нужна строка об отсрочке. Иначе сотрудник, который уже готовил рассылку по старому плану, может продолжить по нему. Если на встрече назвали условие возврата к вопросу, перенесите его вместе с решением. Здесь это согласованная дата запуска.</p></section>
+<section class="article" id="s4"><h2>Что отправить участникам</h2><p>Покажите короткую версию, где видно, что уже согласовано и какие строки ждут ответа. Так выглядел бы протокол условной встречи, если всех устраивает время и осталось вписать календарные даты:</p>
+<ul><li><strong>Решили.</strong> Смотрим макет в пятницу. Рассылку клиентам откладываем до согласования даты запуска.</li><li><strong>Поручили.</strong> Денис отправит Ольге ссылку на макет в четверг до 16:00. Старую форму с тестового адреса Денис снимет после проверки новой.</li><li><strong>Осталось выяснить.</strong> Кто проверит новую форму и когда команда вернётся к выбору даты публикации?</li></ul>
+<p>Перед отправкой проверьте адресатов и вложения. Если участники обсуждали детали, которые должны остаться внутри команды, оставьте их в закрытой копии. Точную цитату сверьте по записи. Фразу, восстановленную по смыслу, оставьте без кавычек. Когда встреча касается важных обязательств, дайте ответственному участнику прочитать спорную строку до рассылки и явно подтвердить её. Молчание в чате оставляет вопрос открытым.</p>
+<p>Если из протокола заводят карточки в рабочей системе, проверьте, что в них переехали условия. Карточка «Снять старую форму» без слов «после проверки новой» превращает порядок работ в два независимых поручения. В примере стоит связать карточки или оставить проверку явным условием в описании задачи. Открытый вопрос о том, кто проверит форму, закрепите за тем, кто соберёт ответ. Саму проверку можно назначить, когда исполнитель известен.</p>
+<p>Выберите одно место, где лежит актуальный протокол. Если после рассылки Денис уточнил срок, поправьте общую версию и сообщите об изменении тем, чьи действия от него зависят. Старое письмо по-прежнему лежит во входящих, поэтому в новом сообщении укажите сам изменившийся пункт. Если подбираете инструмент для регулярных встреч, эти же ошибки можно повторить на вымышленном разговоре и посмотреть, какие строки всё равно придётся сверять вручную. <a href="https://timlabs.online/journal/kak-proverit-ii-assistenta-pered-zapuskom-v-biznese/">Как проверить ИИ-ассистента перед запуском в бизнесе</a></p>
+<p>На ближайшей встрече я бы оставил минуту перед прощанием на чтение вслух. «Денис, ты отправляешь макет Ольге в четверг. В пятницу смотрим. Дату запуска назовём после проверки формы». Если кто-то остановит вас на слове «отправляешь» или «в четверг», договорённость ещё можно уточнить прямо в разговоре.</p></section>
+</article><section class="tl-sources"><h2>Источники</h2><ol><li id="source-1"><a data-editorial-source="true" href="https://support.microsoft.com/en-gb/teams/meetings-events/recap-a-teams-meeting" rel="noopener">Microsoft. Recap a Teams meeting</a></li></ol></section>
+<!--tl-podbor-v1--><section class="tlp" id="tl-podbor" aria-labelledby="tlp-h" data-picker="compact">
+<h2 id="tlp-h">Подобрать мастера</h2>
+<p class="tlp-intro">Укажите, что вам нужно, и выберите удобный способ связи.</p>
+<fieldset><legend>Что важно сейчас?</legend><div class="tlp-ch">
+<label><input type="radio" name="tlp-what" value="беременность и роды"><span>Беременность и роды</span></label>
+<label><input type="radio" name="tlp-what" value="тело и восстановление"><span>Тело и восстановление</span></label>
+<label><input type="radio" name="tlp-what" value="ретрит или поездка по КМВ"><span>Ретрит или поездка по КМВ</span></label>
+<label><input type="radio" name="tlp-what" value="внутренняя опора и сообщество" aria-label="Внутренняя опора и сообщество"><span>Опора и сообщество</span></label>
+<label><input type="radio" name="tlp-what" value="другое"><span>Другое</span></label>
+</div></fieldset>
+<div class="tlp-selects">
+<label>Формат<select name="tlp-where">
+<option value="">Любой формат</option><option value="на месте, Кавминводы">Кавминводы</option>
+<option value="онлайн">Онлайн</option><option value="пока не знаю">Пока не знаю</option>
+</select></label>
+<label>Когда<select name="tlp-when">
+<option value="">Без срока</option><option value="в ближайшие дни">В ближайшие дни</option>
+<option value="в этом месяце">В этом месяце</option><option value="пока присматриваюсь">Присматриваюсь</option>
+</select></label>
+</div>
+<div class="tlp-go">
+<a class="tlp-main" data-tlp="wa" href="https://wa.me/79938917761" target="_blank" rel="noopener"><span>Написать в WhatsApp <span aria-hidden="true">↗</span></span></a>
+<a data-tlp="tg" href="https://t.me/TimLabs_bot?start=podbor" target="_blank" rel="noopener"><span>Telegram-бот</span></a>
+<a data-tlp="ask" href="https://t.me/TimLabs_bot?start=q" target="_blank" rel="noopener">Задать вопрос в Telegram</a>
+</div>
+<small>Ответы не сохраняются на сайте: они только складываются в текст сообщения, и вы сами решаете, отправлять ли его. Не указывайте диагнозы и сведения о здоровье. Подробнее — в <a href="/privacy/">политике обработки данных</a>. Практики мастеров носят велнес-характер и не являются медицинской помощью.</small>
+<script>(function(){
+  var box=document.getElementById('tl-podbor');
+  if(!box)return;
+  var wa=box.querySelector('[data-tlp="wa"]'), tg=box.querySelector('[data-tlp="tg"]');
+  if(!wa || !tg)return;
+  function update(){
+    var choices=Array.from(box.querySelectorAll('input[name="tlp-what"]'));
+    var topic=choices.findIndex(function(choice){return choice.checked;})+1;
+    var format=box.querySelector('[name="tlp-where"]'), timing=box.querySelector('[name="tlp-when"]');
+    var text=['Здравствуйте, Тим! Хочу подобрать мастера.'];
+    if(topic)text.push('Что важно: '+choices[topic-1].value+'.');
+    if(format.value)text.push('Формат: '+format.value+'.');
+    if(timing.value)text.push('Когда: '+timing.value+'.');
+    text.push('Нашёл(ла) вас на странице: '+location.origin+location.pathname);
+    wa.href='https://wa.me/79938917761?text='+encodeURIComponent(text.join('\n'));
+    tg.href='https://t.me/TimLabs_bot?start=podbor'+
+      (topic?'_w'+topic:'')+(format.selectedIndex?'_f'+format.selectedIndex:'')+
+      (timing.selectedIndex?'_t'+timing.selectedIndex:'');
+  }
+  box.addEventListener('change',update);
+  window.addEventListener('pageshow',update);
+  update();
+  box.addEventListener('click',function(event){
+    var link=event.target.closest&&event.target.closest('[data-tlp]');
+    if(!link)return;
+    try{if(typeof ym==='function')ym(111725024,'reachGoal','podbor_send',{via:link.getAttribute('data-tlp'),page:location.pathname});}catch(_){}
+  });
+})();</script>
+</section>
+
+  <section class="related">
+<h2>Читайте также</h2>
+<div class="rel-list"><a href="https://timlabs.online/journal/">Журнал «Компас»</a><a href="https://timlabs.online/journal/ruchnoe-podtverzhdenie-deystviy-ii-agenta/">Как устроить ручное подтверждение действий ИИ-агента</a><a href="https://timlabs.online/journal/kak-proverit-ii-assistenta-pered-zapuskom-v-biznese/">Как проверить ИИ-ассистента перед запуском в бизнесе</a></div>
+</section>
+<!--tl-sub-v1--><div class="tls" style="margin:24px 0;padding:16px 18px;border:1px solid var(--stroke,rgba(255,255,255,.12));border-radius:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<span style="flex:1 1 240px;color:var(--text,#e7ecf7)">📬 Новые статьи журнала «Компас» — в Telegram-канале</span>
+<a href="https://t.me/timlabs_journal" target="_blank" rel="noopener" style="padding:10px 16px;border-radius:10px;background:var(--cyan,#00b4ff);color:#00121f;font-weight:600;text-decoration:none">Подписаться</a>
+</div>
+  <p class="disclaimer">Материал носит информационный характер. Актуальность деталей уточняйте самостоятельно.</p>
+</main>
+<footer class="pp-foot"><div class="pp-wrap"><p>© 2026 ТимЛабс (TimLabs), журнал «Компас» на timlabs.online</p><p><a href="/privacy/">Политика обработки данных</a> · <a href="/consent/">Согласие на обработку данных</a> · <a href="/terms/">Пользовательское соглашение</a> · <a href="#" id="tl-consent-settings">Настройки данных</a> · 16+</p><p>Владелец сайта: Гуцев Тимур Олегович (самозанятый), ИНН 460302385684, г. Краснодар, пр. Мира, 28 · <a href="mailto:timurgutsev@yandex.ru">timurgutsev@yandex.ru</a></p></div><!--tl-space-pref-v1--><button type="button" class="tl-space-control" aria-pressed="false" hidden>Пауза фонового движения</button><!--/tl-space-pref-v1--></footer>
+<!-- tl-consent-v2: согласие на обработку данных (152-ФЗ / cookie) -->
+<style>@layer tl-base,legacy;@layer legacy{
+#tl-consent-veil{position:fixed;inset:0;z-index:9998;display:none;
+  background:rgba(3,6,14,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+#tl-consent-veil.show{display:block}
+body.tl-consent-lock{overflow:hidden}
+#tl-consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;
+  max-width:720px;margin:0 auto;display:none;
+  background:rgba(10,15,28,.97);border:1px solid rgba(0,180,255,.35);
+  border-radius:14px;padding:14px 16px;
+  box-shadow:0 10px 40px rgba(0,0,0,.5);
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:#e7ecf7;font-size:.86rem;line-height:1.55;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+#tl-consent.show{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#tl-consent p{margin:0;flex:1 1 320px}
+#tl-consent a{color:#00b4ff}
+#tl-consent .tl-btns{display:flex;gap:8px;flex-wrap:wrap;flex:0 0 auto}
+#tl-consent button{cursor:pointer;border-radius:10px;padding:10px 16px;
+  font-weight:700;font-size:.83rem;font-family:inherit;border:1px solid transparent}
+#tl-consent .tl-ok{background:linear-gradient(120deg,#00b4ff,#38c7ff);color:#00131f;border:0}
+#tl-consent .tl-no{background:transparent;color:#9aa3b8;border-color:rgba(255,255,255,.18)}
+#tl-consent .tl-no:hover{color:#e7ecf7;border-color:rgba(255,255,255,.35)}
+#tl-consent .tl-ok:hover{filter:brightness(1.08)}
+@media (max-width:560px){#tl-consent .tl-btns{width:100%}#tl-consent button{flex:1 1 auto}}
+}</style>
+<div id="tl-consent-veil"></div>
+<div aria-label="Согласие на обработку данных" aria-modal="true" id="tl-consent" role="dialog">
+<p>Мы используем cookie и веб-аналитику, чтобы понимать, как люди пользуются сайтом.
+  Без них сайт тоже работает. Нажимая «Принять», вы даёте <a href="/consent/">согласие на обработку данных</a> веб-аналитики. Подробности — в <a href="/privacy/">политике обработки данных</a>.</p>
+<div class="tl-btns">
+<button class="tl-ok" id="tl-consent-ok" type="button">Принять</button>
+<button class="tl-no" id="tl-consent-no" type="button">Только необходимые</button>
+</div>
+</div>
+<script src="/assets/tl-consent.3861db3008cb.js" integrity="sha256-OGHbMAjLdQ++bFlxFSLp7VDHfIkx54CIXVsm7emLNf8=" crossorigin="anonymous" defer></script>
+<script>(function(){var b=document.querySelector(".pj-progress"),a=document.querySelector("main.pa article");if(!b||!a)return;var links=[].slice.call(document.querySelectorAll("nav.toc a")),secs=links.map(function(l){return document.getElementById((l.getAttribute("href")||"").slice(1));});function f(){var r=a.getBoundingClientRect(),h=r.height-innerHeight*.6,p=Math.min(1,Math.max(0,(-r.top+innerHeight*.2)/Math.max(1,h)));b.style.transform="scaleX("+p+")";var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<120)cur=i;});links.forEach(function(l,i){l.classList.toggle("cur",i===cur);});}addEventListener("scroll",f,{passive:true});f();})();</script><script defer="" src="/assets/tl-motion.js?v=d8a3c0e8d4"></script>
+<!--tl-ask-v1--><script>(function(){
+var slug=(location.pathname.replace(/\/$/,'').split('/').pop()||'home').replace(/[^a-z0-9-]/gi,'').slice(0,50);
+var url='https://t.me/TimLabs_bot?start=q_'+slug;
+var l=document.querySelectorAll('[data-tlp="ask"]');for(var i=0;i<l.length;i++)l[i].href=url;
+var b=document.getElementById('tl-clip-btn');
+if(b)b.addEventListener('click',function(e){e.stopImmediatePropagation();window.open(url,'_blank','noopener');
+try{if(typeof ym==='function')ym(111725024,'reachGoal','ask_click',{page:location.pathname});}catch(_){}} ,true);
+})();</script>
+<!--tl-donate-v2--><a id="tl-donate" href="https://finance.ozon.ru/apps/sbp/ozonbankpay/01a185ec-6f36-7447-a97a-2944ba12dfc2" target="_blank" rel="noopener" title="Перевод по СБП через любой банк" aria-label="Поддержать проект: перевод по СБП через любой банк">
+<span aria-hidden="true">💙</span><span class="tld-t">Поддержать проект</span><button type="button" class="tld-x" aria-label="Скрыть">×</button></a>
+<style>@layer tl-base,legacy;@layer legacy{
+#tl-donate{position:fixed;left:14px;bottom:14px;z-index:900;display:flex;align-items:center;gap:8px;padding:9px 10px 9px 14px;border-radius:999px;
+  font:600 .82rem/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#e7ecf7;text-decoration:none;
+  background:rgba(12,17,32,.72);border:1px solid rgba(0,180,255,.35);box-shadow:0 8px 28px rgba(0,0,0,.4),0 0 18px rgba(0,180,255,.15);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .35s,transform .35s,border-color .2s}
+#tl-donate.on{opacity:1;transform:none;pointer-events:auto}
+#tl-donate:hover{border-color:#d100ff}
+#tl-donate:focus-visible{outline:2px solid #00b4ff;outline-offset:3px}
+#tl-donate .tld-x{all:unset;cursor:pointer;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;color:#9aa3b8;font-size:1rem}
+#tl-donate .tld-x:hover{color:#fff;background:rgba(255,255,255,.1)}
+@media (max-width:480px){#tl-donate{font-size:.78rem;padding:8px 8px 8px 12px}}
+@media (prefers-reduced-motion:reduce){#tl-donate{transition:none}}
+}</style>
+<script>(function(){var d=document.getElementById('tl-donate');if(!d)return;
+function ok(){try{return !!localStorage.getItem('tl-consent-v2')&&!sessionStorage.getItem('tl-donate-off');}catch(e){return true;}}
+function upd(){var h=document.documentElement,sc=(h.scrollTop||document.body.scrollTop)/Math.max(1,h.scrollHeight-innerHeight);
+d.classList.toggle('on',ok()&&sc>.3&&sc<.97);}
+addEventListener('scroll',upd,{passive:true});addEventListener('click',function(){setTimeout(upd,80)});
+d.querySelector('.tld-x').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();try{sessionStorage.setItem('tl-donate-off','1')}catch(_){};d.classList.remove('on');});
+})();</script>
+<!--tl-goals-v1--><script>/* цели Метрики: только после согласия (ym есть лишь после «Принять»), без личных данных */
+(function(){function g(id,p){try{if(typeof ym==='function')ym(111725024,'reachGoal',id,p||{page:location.pathname});}catch(e){}}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(/wa\.me|whatsapp\.com/.test(h))g('wa_click');
+else if(/t\.me\/timlabs_journal/i.test(h))g('channel_click');
+else if(/t\.me\/TimLabs_bot/i.test(h))g('bot_click');
+else if(/t\.me\//.test(h))g('tg_click');
+else if(/^tel:/.test(h))g('tel_click');
+else if(/^mailto:/.test(h))g('mail_click');
+else if(/timlabs\.online\/(massage-kislovodsk|ekskursii-kislovodsk|retrit-otshelnik|transformacionnyj-retrit|bratstvo|podgotovka|soprovozhdenie|vosstanovlenie|konsultaciya)/.test(a.href))g('service_click');
+else if(a.host&&a.host!==location.host)g('outbound_master');},true);})();</script>
+</body>
+</html>
