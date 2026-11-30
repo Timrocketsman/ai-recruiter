@@ -2,6 +2,7 @@
 (() => {
   const field = document.querySelector("body > .tl-space");
   if (!field || !CSS.supports("mask-image","linear-gradient(black,black)")) return;
+  if (getComputedStyle(field).getPropertyValue("--tl-section-field").trim() === "routes") return;
   const key = "tl-studio-motion";
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
   const data = navigator.connection;
