@@ -678,3 +678,79 @@ html:has(> head > link[rel=canonical]:is(
     }
   }
 }
+
+/* Creative sections: one page edge, a readable measure and a clear end to the page. */
+:root:has(link[rel="canonical"]:is(
+  [href^="https://timlabs.online/knigi/"],
+  [href^="https://timlabs.online/music/"],
+  [href^="https://timlabs.online/stihi/"],
+  [href="https://timlabs.online/ob-avtore/"]
+)) > body {
+  --creative-inset: 24px;
+  --creative-step: clamp(24px, 3.2vw, 46px);
+  @media (max-width: 700px) { --creative-inset: 16px }
+
+  & main.ps-show > .crumb, & main.au-page > .crumb {
+    margin-block: 0;
+    padding-block: 12px 6px;
+  }
+  & main.ps-show > header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding-block: clamp(14px, 2.2vw, 28px) 0;
+  }
+  & main.ps-show > header > :is(h1, .kick, .lead, .stats, .chips) { margin-block: 0 }
+  & main.ps-show > header .lead { max-width: 64ch; line-height: 1.55 }
+  & main.ps-show > header .chips { gap: 6px 12px }
+  & main.ps-show > section:not(.why, .order) { margin-block: var(--creative-step) }
+  & main.ps-show > :is(.st-toc, .why, .order) { margin-block-start: var(--creative-step) }
+  & main.ps-show .st-toc a { padding-block: 9px }
+  & main.ps-show .pm-img { aspect-ratio: auto; height: auto }
+  & main.au-page article { line-height: 1.65 }
+  & main.au-page article h2 { margin-block: var(--creative-step) 12px }
+  & main.au-page article p { margin-block: 0 1em }
+  & main:has(> .ed-hero) .pp-sec { padding-block: var(--creative-step) }
+  & main:has(> .ed-hero) .pp-sec + .pp-sec { padding-block-start: 8px }
+
+  @media (min-width: 900px) {
+    & main.ps-show > header.hero:has(.stats) {
+      grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr);
+      column-gap: clamp(32px, 6vw, 84px);
+      align-content: start;
+    }
+    & main.ps-show > header.hero:has(.stats) > :is(.kick,h1,.lead) { grid-column: 1 }
+    & main.ps-show > header.hero .stats { grid-area: 2 / 2; align-self: end }
+    & main.ps-show > header.hero .chips { grid-area: 3 / 2; align-self: start }
+  }
+
+  & :is(footer.pp-foot, footer:has(> a.back)) {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1240px;
+    margin: var(--creative-step) auto 0;
+    padding: 20px var(--creative-inset) max(82px,calc(66px + env(safe-area-inset-bottom)));
+    border-block-start: 1px solid var(--line-2);
+    color: var(--mute);
+    font-size: 14px;
+    line-height: 1.55;
+  }
+  & footer.pp-foot > .pp-wrap { width: 100%; max-width: none; padding: 0; margin: 0 }
+  & :is(footer.pp-foot, footer:has(> a.back)) p { max-width: 86ch; margin: 0 0 8px; overflow-wrap: anywhere }
+  & main.ps-show { padding-block-end: 0 }
+  & #bar.bar {
+    background: var(--paper-2);
+    border-color: var(--line-2);
+    color: var(--ink);
+    box-shadow: 0 6px 24px color-mix(in srgb,var(--ink) 12%,transparent);
+  }
+  & #bar :is(span,small) { color: inherit }
+  & #bar small { color: var(--mute) }
+  & #bar a { background: var(--tl-action-bg); color: var(--tl-action-ink); border-radius: 10px }
+  & #bar :is(button,a) { flex-shrink: 0 }
+  & footer a { text-underline-offset: .2em }
+  & footer > a.back { display: inline-block; margin-block: 0 10px }
+  & footer.pp-foot > p { margin-inline: 0 }
+  & :is(main,footer) :focus-visible { outline-offset: 3px }
+  & main :is(article[id],section[id]) { scroll-margin-top: 76px }
+}
