@@ -480,7 +480,21 @@ html:has(> head > link[rel=canonical]:is(
   [href^="https://timlabs.online/ii-avtomatizaciya/"],
   [href^="https://timlabs.online/obuchenie/"],
   [href^="https://timlabs.online/shkola/"],
-  [href^="https://timlabs.online/zhivoj-ofis/"]
+  [href^="https://timlabs.online/zhivoj-ofis/"],
+  [href^="https://timlabs.online/partners/"],
+  [href="https://timlabs.online/massage-kislovodsk/"],
+  [href="https://timlabs.online/beremennost-i-rody/"],
+  [href="https://timlabs.online/podgotovka-k-beremennosti/"],
+  [href="https://timlabs.online/soprovozhdenie-beremennosti-onlayn/"],
+  [href="https://timlabs.online/podgotovka-k-rodam/"],
+  [href="https://timlabs.online/vosstanovlenie-posle-rodov/"],
+  [href="https://timlabs.online/konsultaciya-grudnoe-vskarmlivanie/"],
+  [href="https://timlabs.online/telo-i-vosstanovlenie/"],
+  [href="https://timlabs.online/retrity-i-kmv/"],
+  [href="https://timlabs.online/retrit-otshelnik/"],
+  [href="https://timlabs.online/bratstvo-1331/"],
+  [href="https://timlabs.online/bratstvo-edinomyshlennikov/"],
+  [href="https://timlabs.online/ekskursii-kislovodsk/"]
 )) > body {
   --tl-section-field: routes;
   --route-blue: #74aee4;
@@ -528,6 +542,38 @@ html:has(> head > link[rel=canonical]:is(
 }
 
   & > .tl-space > span, & .tl-space-control { display:none }
+  /* Partner publications use a lean article template with no background element. */
+  &:not(:has(> .tl-space))::before {
+    content:""; position:fixed; inset:0; z-index:0; pointer-events:none;
+    opacity:1; mix-blend-mode:normal;
+    background:
+      radial-gradient(ellipse at 95% 18%,color-mix(in srgb,var(--route-blue) 12%,transparent),transparent 66%),
+      radial-gradient(ellipse at 5% 78%,color-mix(in srgb,var(--route-violet) 10%,transparent),transparent 63%),
+      linear-gradient(90deg,color-mix(in srgb,var(--route-grid) 11%,transparent) 1px,transparent 1px) 0 0/54px 54px,
+      linear-gradient(color-mix(in srgb,var(--route-grid) 11%,transparent) 1px,transparent 1px) 0 0/54px 54px;
+    mask-image:radial-gradient(ellipse at center,transparent 20%,black 92%);
+  }
+  & .tl-partner-routes {display:flex; flex-wrap:wrap; gap:6px 10px; margin-top:16px}
+  & .tl-partner-routes a, & a.tl-partner-contact {
+    display:inline-flex; align-items:center; min-height:44px; box-sizing:border-box;
+    padding:8px 14px; border-radius:10px; border:1px solid var(--line-2);
+    background:var(--section-surface); color:var(--ink); text-decoration:none;
+    font:600 15px/1.35 var(--sans);
+  }
+  & a.tl-partner-contact {margin:8px 0}
+  & main a.rd-primary[data-rd-action="partner_contact"] {background:var(--tl-action-bg);color:#fff!important;-webkit-text-fill-color:#fff;border-radius:10px}
+  & :is(.tl-partner-routes a,.tl-partner-contact):is(:hover,:focus-visible) {
+    border-color:var(--route-blue); color:var(--rd-accent)
+  }
+  & main :is(.hub-hero,.gcard.proj,.pa-cta,.callout) {
+    color:var(--ink); text-align:start;
+  }
+  & main :is(.gcard.proj,.pa-cta,.callout) {
+    border:1px solid var(--line-2);border-radius:15px;background:var(--section-surface);
+  }
+  & main .hub-hero {margin-inline:0; margin-bottom:clamp(20px,3vw,40px)}
+  & main .hub-hero p {margin-inline:0;max-width:62ch}
+
   & main :is(.pj-hero,.sh-hero,.ed-hero,.faq-hero) {
     padding-block:clamp(24px,4.2vw,58px) clamp(18px,3vw,40px);
     background:transparent;
