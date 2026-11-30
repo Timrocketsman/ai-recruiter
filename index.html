@@ -807,8 +807,12 @@ main{--home-r:22px;--home-pad:clamp(18px,3.1vw,38px)}
   display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:clamp(16px,2.25vw,28px);
 }
 .tl-service-spread .tl-service:not(.tl-service-feature) .tl-service-link{margin-top:auto}
-.tl-service-spread .tl-service-topics,.tl-service-spread .tl-service-book{margin:0 clamp(16px,2.25vw,28px) 19px;padding:0}
-.tl-service-spread .tl-service-book{width:37px}
+.tl-service-spread .tl-service-topics{margin:0 clamp(16px,2.25vw,28px) 19px;padding:0}
+.tl-service-learn .tl-service-actions{
+  display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-top:auto;padding-top:4px;
+}
+.tl-service-spread .tl-service-actions .tl-service-link{margin:0}
+.tl-service-actions .tl-service-secondary{color:var(--mute);font-weight:500}
 .tl-service-spread>.tl-service.tl-service-learn{display:flex}
 @media(max-width:767px){
   .tl-service-spread{display:block}
@@ -1231,7 +1235,7 @@ html body:has(>.tl-space) .pl-ic{
 <div class="tl-service-spread">
 <article class="tl-service tl-service-feature"><div class="tl-service-copy"><h3 id="b2b-h"><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Журнал под ключ</a></h3><p>Статьи по поисковому спросу, редакционная проверка и публикация на вашем сайте.</p><a class="tl-service-link" href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Как устроен запуск →</a></div><a class="tl-service-workflow" href="/journal/" aria-label="Посмотреть журнал «Компас»"><ol><li>Спрос</li><li>Редактура</li><li>Публикация</li></ol><span class="tl-case-link">Пример: журнал «Компас» ↗</span></a></article>
 <article class="tl-service tl-service-auto"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/">Боты и ИИ-агенты</a></h3><p>Ответы клиентам, заявки, отчёты и документы. Разберём процесс и выберем задачу для автоматизации.</p><a class="tl-service-link" href="/ii-avtomatizaciya/">Подобрать решение →</a></div><div class="tl-service-topics" aria-label="Задачи"><span>Заявки</span><span>Документы</span><span>Отчёты</span></div></article>
-<article class="tl-service tl-service-learn"><div class="tl-service-copy"><h3><a href="/obuchenie/">Обучение на ваших задачах</a></h3><p>От разовой настройки до личного сопровождения и занятий для команды.</p><a class="tl-service-link" href="/obuchenie/">Выбрать формат →</a></div><a class="tl-service-book" href="/knigi/#book3" aria-label="Книга «Промт-инженеринг для новичков»"><img src="/media/showcase/books/book3.webp" width="533" height="800" alt="Обложка книги Тимура Гуцева «Промт-инженеринг для новичков»" loading="lazy" decoding="async"></a></article>
+<article class="tl-service tl-service-learn"><div class="tl-service-copy"><h3><a href="/obuchenie/">Обучение на ваших задачах</a></h3><p>От разовой настройки до личного сопровождения и занятий для команды.</p><div class="tl-service-actions"><a class="tl-service-link" href="/obuchenie/">Выбрать формат →</a><a class="tl-service-link tl-service-secondary" href="/knigi/#book3">Книга по промтам →</a></div></div></article>
 <article class="tl-service tl-service-trace"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/cifrovoj-sled/">Экосистема цифрового следа</a></h3><p>Сайт, журнал и площадки проекта — с общей структурой и связями между материалами.</p><a class="tl-service-link" href="/ii-avtomatizaciya/cifrovoj-sled/">Посмотреть состав →</a></div></article>
 </div></div></section><!--/tl-ai-v1-->
 <section class="pp-sec tl-projects" aria-labelledby="tl-projects-h"><div class="pp-wrap">
