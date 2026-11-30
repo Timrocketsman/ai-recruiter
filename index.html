@@ -161,8 +161,6 @@ window.tlLoadMetrika = function () {
 <link rel="preload" href="/assets/fonts/corm-cyr-500i.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/tl-paper.css?v=e23f652ff9">
 <link rel="stylesheet" href="/assets/tl-site.css?v=2b8ae8fabc">
-<link rel="preload" as="image" href="/media/studio/compass-day-v1.webp" media="(prefers-color-scheme: light)" fetchpriority="high">
-<link rel="preload" as="image" href="/media/studio/compass-night-v1.webp" media="(prefers-color-scheme: dark)" fetchpriority="high">
 <style id="tl-studio-design">/* TimLabs studio · scoped home/store composition · 18 Nov 2026.
    Native CSS only. Existing catalog, cart, fonts and SEO stay authoritative. */
 .tl-home-hero{padding:clamp(44px,6vw,84px) 0 32px}
@@ -859,6 +857,131 @@ html.js #mastera :is(.pp-head,.pp-row).rv{opacity:1;transform:none;filter:none}
 .tl-home-picker .tlp-go a{flex:0 1 auto;min-height:44px}
 .tl-home-picker fieldset label span{min-height:44px;display:flex;align-items:center}
 #svyaz{padding-bottom:clamp(32px,6vw,72px)}
+
+/* Homepage: quiet paper, with the movement and colour concentrated in the content. */
+body.tl-home-connected>.tl-space[data-tone=still]{
+  background:radial-gradient(ellipse 72% 440px at 75% 0%,color-mix(in srgb,var(--accent) 5%,transparent),transparent 90%);
+}
+body.tl-home-connected main :is(.pp-sec,.tlg-sec,.pp-close){padding-block:clamp(24px,3.15vw,45px)}
+body.tl-home-connected main .pp-head{margin-bottom:clamp(16px,2.5vw,30px);row-gap:10px}
+body.tl-home-connected main .pp-head h2{margin-top:0}
+body.tl-home-connected main .pp-head p{margin-top:8px}
+body.tl-home-connected #moi.tlg-sec{padding-block:clamp(26px,3.2vw,44px)}
+body.tl-home-connected #moi .tl-arc-beam{opacity:.48}
+body.tl-home-connected #svyaz{padding-block:clamp(27px,3.3vw,48px)}
+body.tl-home-connected .tl-home-hero{padding:clamp(24px,4vw,54px) 0 clamp(17px,2vw,28px)}
+body.tl-home-connected .tl-home-hero .pp-wrap{row-gap:clamp(14px,2.1vw,26px)}
+body.tl-home-connected .tl-home-hero h1{font-size:clamp(35px,4.2vw,61px);margin:0 0 15px}
+body.tl-home-connected .tl-home-hero .pp-lead{margin-bottom:20px}
+body.tl-home-connected .tl-home-hero .pp-facts{margin-top:0}
+body.tl-home-connected .tl-home-hero .pp-hero-art{
+  padding:0;overflow:hidden;background:var(--paper-2);border-radius:19px;
+}
+body.tl-home-connected .tl-depth-meta{
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;
+  padding:8px clamp(13px,2vw,22px);border-top:1px solid var(--line);
+}
+body.tl-home-connected .tl-depth-meta .pp-tim{margin:0;min-height:44px}
+body.tl-home-connected .tl-depth-meta .pp-tim img{width:34px;height:34px}
+body.tl-home-connected .tl-connect-journal{
+  display:inline-flex;align-items:center;gap:6px;min-height:44px;color:var(--ink);
+  text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px;font-size:13px;
+}
+body.tl-home-connected .tl-connect-journal:hover{color:var(--accent)}
+.tl-connect-map{
+  --wire:color-mix(in srgb,var(--accent) 55%,var(--line-2));--trace:#9170d4;
+  --hub-size:clamp(44px,6vw,74px);
+  position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) var(--hub-size) minmax(0,.9fr);
+  align-items:center;gap:clamp(18px,3.1vw,45px);margin:0;
+  min-height:clamp(154px,19vw,257px);padding:clamp(14px,2.45vw,30px);
+  background:radial-gradient(ellipse at 53% 48%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 68%);
+}
+.tl-connect-map::before{
+  content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;
+  background-image:radial-gradient(var(--line-2) 1px,transparent 1px);
+  background-size:14px 14px;
+  mask-image:radial-gradient(ellipse at 53% 48%,#000,transparent 83%);
+  opacity:.75;
+}
+.tl-connect-inputs{display:grid;gap:clamp(9px,1.2vw,15px);justify-items:stretch;position:relative}
+.tl-connect-inputs::after{
+  content:"";position:absolute;top:16px;bottom:16px;left:calc(100% + clamp(10px,1.6vw,23px));
+  border-inline-end:1px solid var(--wire);border-block:1px solid var(--wire);width:5px;border-radius:0 5px 5px 0;
+}
+.tl-connect-inputs>span{
+  position:relative;display:flex;align-items:center;min-height:33px;gap:8px;
+  padding:6px 9px;border:1px solid var(--line-2);border-radius:8px;
+  background:var(--paper-2);color:var(--ink);font:550 clamp(11px,1.05vw,14px)/1.22 var(--sans);
+}
+.tl-connect-inputs>span::before{
+  content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--wire);
+}
+.tl-connect-inputs>span::after{
+  content:"";position:absolute;left:100%;width:clamp(11px,1.7vw,24px);
+  height:1px;background:var(--wire);
+}
+.tl-connect-hub,.tl-connect-end{position:relative;display:grid;justify-items:center;gap:8px;color:var(--ink)}
+.tl-connect-hub::before,.tl-connect-hub::after{
+  content:"";position:absolute;top:calc(var(--hub-size)/2);height:1px;width:clamp(18px,3.1vw,45px);
+  background:linear-gradient(90deg,var(--wire),var(--trace));
+}
+.tl-connect-hub::before{right:100%}
+.tl-connect-hub::after{left:100%}
+.tl-connect-hub b,.tl-connect-end b{position:absolute;top:calc(100% + 8px);font:600 clamp(11px,1.15vw,14px)/1.3 var(--sans);white-space:nowrap}
+.tl-connect-hub>span,.tl-connect-end>span{
+  width:100%;height:var(--hub-size);border:1px solid var(--line-2);border-radius:clamp(9px,1.5vw,16px);
+  display:grid;place-items:center;background:var(--paper-2);
+}
+.tl-connect-hub>span{
+  border-color:var(--wire);
+  background:linear-gradient(148deg,color-mix(in srgb,var(--accent) 17%,var(--paper-2)),var(--paper-2) 56%,color-mix(in srgb,var(--trace) 16%,var(--paper-2)));
+  box-shadow:inset 0 1px color-mix(in srgb,var(--accent) 24%,transparent);
+}
+.tl-connect-hub>span::before,.tl-connect-end>span::before{
+  content:"";width:52%;aspect-ratio:1;display:block;border:1px solid var(--wire);
+  background:repeating-linear-gradient(90deg,transparent 0 24%,var(--wire) 25% 27%,transparent 28% 48%);
+  transform:rotate(-18deg);border-radius:26%;
+}
+.tl-connect-end>span::before{
+  width:30%;aspect-ratio:1.5;border:0;border-radius:0;border-bottom:2px solid var(--trace);
+  border-left:2px solid var(--trace);transform:rotate(-45deg);background:none;
+}
+body.tl-home-connected .tl-service-spread .tl-service-workflow{
+  display:block;margin:clamp(12px,2vw,24px);padding:clamp(11px,2vw,21px);color:var(--ink);
+  border:1px solid var(--line-2);border-radius:13px;background:var(--paper-2);text-decoration:none;
+}
+body.tl-home-connected .tl-service-workflow ol{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 8px;padding:0;list-style:none;gap:7px;
+}
+body.tl-home-connected .tl-service-workflow li{
+  display:grid;align-content:start;gap:9px;position:relative;
+  min-width:0;color:var(--ink);font:550 clamp(11px,1.1vw,14px)/1.25 var(--sans);
+}
+body.tl-home-connected .tl-service-workflow li::before{
+  content:"";display:block;width:9px;height:9px;border:1px solid var(--accent);border-radius:3px;background:var(--paper-2);
+}
+body.tl-home-connected .tl-service-workflow li:not(:last-child)::after{
+  content:"";position:absolute;left:13px;right:0;top:4px;height:1px;
+  background:linear-gradient(90deg,var(--line-2),color-mix(in srgb,#9a7bda 56%,var(--line)));
+}
+body.tl-home-connected .tl-service-workflow .tl-case-link{
+  display:inline-flex;align-items:center;min-height:40px;font-size:13px;color:var(--mute);
+  text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:4px;
+}
+body.tl-home-connected .tl-service-workflow:hover .tl-case-link{color:var(--accent)}
+body.tl-home-connected .tl-project-picture img{object-position:center center}
+body.tl-home-connected .tl-project-picture.tl-project-editorial img{object-position:center 62%}
+@media(max-width:767px){
+  body.tl-home-connected .tl-home-hero h1{font-size:clamp(31px,8.6vw,52px)}
+  body.tl-home-connected .tl-home-hero .pp-hero-art{order:0!important}
+  body.tl-home-connected .tl-service-spread .tl-service-workflow{margin-top:0}
+}
+@media(max-width:365px){
+  .tl-connect-map{gap:15px;padding:12px}
+  .tl-connect-hub::before,.tl-connect-hub::after{width:15px}
+  .tl-connect-inputs::after{left:calc(100% + 5px)}
+  .tl-connect-inputs>span::after{width:7px}
+}
 </style>
 <!--tl-space-head-v1--><style id="tl-space-theme">/* TimLabs perspective drawing. Only the two drawing planes move. */
 body:has(>.tl-space){isolation:isolate}
@@ -1064,8 +1187,8 @@ html body:has(>.tl-space) .pl-ic{
     border-color:ButtonText!important;box-shadow:none!important;
   }
 }
-</style><script src="/assets/tl-space-v1.js?v=d964f4d642" defer></script><!--/tl-space-head-v1--></head>
-<body><!--tl-space-body-v1--><div class="tl-space" data-tone="studio" aria-hidden="true"><span class="tl-space-far"></span><span class="tl-space-format"></span><span class="tl-space-glint"></span></div><!--/tl-space-body-v1-->
+</style><!--/tl-space-head-v1--></head>
+<body class="tl-home-connected"><!--tl-space-body-v1--><div class="tl-space" data-tone="still" aria-hidden="true"></div><!--/tl-space-body-v1-->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <g id="i-tg"><path d="M22 3 11.2 13.6M22 3 15.1 21.5 11.2 13.6 2.6 9.7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></g>
   <g id="i-yt"><rect x="2.5" y="5.6" width="19" height="12.8" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M10.3 9.4 15.6 12l-5.3 2.6z" fill="currentColor"/></g>
@@ -1087,27 +1210,26 @@ html body:has(>.tl-space) .pl-ic{
 <main>
 <section class="pp-hero pp-home-business tl-home-hero"><div class="pp-wrap">
   <div class="pp-hero-text">
-    <h1>ИИ для бизнеса<br><em>и вашей команды</em></h1>
-    <p class="pp-lead">Настрою ИИ-агентов для заявок, отчётов и публикаций. Помогу вашей команде применять их в работе.</p>
+    <h1>Соединяю людей,<br> <em>проекты и процессы</em></h1>
+    <p class="pp-lead">Связываю заявки, документы и публикации. Настраиваю ИИ-агентов, чтобы команда меньше времени тратила на рутину.</p>
     <div class="pp-cta"><a class="pp-btn" href="/ii-avtomatizaciya/">Подобрать решение</a><a class="pp-link" href="/zhivoj-ofis/">Офис агентов →</a></div>
   </div>
   <div class="pp-hero-art">
-    <div class="tl-depth-stage" data-compass="/assets/tl-compass-v2.js?v=10b51873f8">
-      <picture aria-hidden="true"><source media="(prefers-color-scheme: light)" srcset="/media/studio/compass-day-v1.webp"><img src="/media/studio/compass-night-v1.webp" width="600" height="480" alt="" fetchpriority="high" decoding="async"></picture>
-      <canvas class="tl-compass-canvas" aria-hidden="true"></canvas>
-      <div class="tl-portal-preview" data-image="/media/studio/kompas-case.webp" aria-hidden="true"></div>
-      <a class="tl-portal-link" href="/journal/">Журнал «Компас» <span aria-hidden="true">↗</span></a>
-    </div>
+    <figure class="tl-connect-map" aria-label="Заявки, документы и публикации проходят через ИИ-агентов и возвращаются в работу команды">
+      <div class="tl-connect-inputs"><span>Заявки</span><span>Документы</span><span>Публикации</span></div>
+      <div class="tl-connect-hub"><span aria-hidden="true"></span><b>ИИ-агенты</b></div>
+      <div class="tl-connect-end"><span aria-hidden="true"></span><b>Команда</b></div>
+    </figure>
     <div class="tl-depth-meta">
-    <a class="pp-tim" href="https://wa.me/79938917761" target="_blank" rel="noopener"><img src="/avatar.webp" width="64" height="64" alt="Тим — основатель TimLabs" loading="lazy" decoding="async"><span><b>Тим, автор проекта</b>Обсудим вашу задачу лично</span></a>
-      <button class="tl-motion-toggle" type="button" aria-label="Пауза фонового движения" aria-pressed="false" hidden>Пауза фона</button>
+      <a class="pp-tim" href="https://wa.me/79938917761" target="_blank" rel="noopener"><img src="/avatar.webp" width="64" height="64" alt="Тим — основатель TimLabs" loading="lazy" decoding="async"><span><b>Тим, автор проекта</b>Обсудим вашу задачу лично</span></a>
+      <a class="tl-connect-journal" href="/journal/">Журнал «Компас» <span aria-hidden="true">↗</span></a>
     </div>
   </div>
   <div class="pp-facts"><div><b data-jcount data-count="155">155</b><span>статей в журнале «Компас»</span></div><div><b>ИИ-агенты</b><span>в моей собственной работе</span></div><div><b>Онлайн</b><span>работаю по всей России</span></div></div>
 </div></section>
 <!--tl-ai-v1--><section class="pp-sec tl-services" id="uslugi" aria-labelledby="uslugi-h"><div class="pp-wrap"><div class="pp-head"><div class="pp-ht"><h2 id="uslugi-h">От задачи — <em>к решению</em></h2><p>Автоматизация, собственный журнал и обучение команды. Выберите, с чего начать.</p></div></div>
 <div class="tl-service-spread">
-<article class="tl-service tl-service-feature"><div class="tl-service-copy"><h3 id="b2b-h"><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Журнал под ключ</a></h3><p>Статьи по поисковому спросу, редакционная проверка и публикация на вашем сайте.</p><a class="tl-service-link" href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Как устроен запуск →</a></div><a class="tl-service-image" href="/journal/" aria-label="Посмотреть журнал «Компас»"><img src="/media/studio/kompas-case.webp" width="960" height="680" alt="Статьи и рубрики работающего журнала «Компас»" loading="lazy" decoding="async"></a></article>
+<article class="tl-service tl-service-feature"><div class="tl-service-copy"><h3 id="b2b-h"><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Журнал под ключ</a></h3><p>Статьи по поисковому спросу, редакционная проверка и публикация на вашем сайте.</p><a class="tl-service-link" href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Как устроен запуск →</a></div><a class="tl-service-workflow" href="/journal/" aria-label="Посмотреть журнал «Компас»"><ol><li>Спрос</li><li>Редактура</li><li>Публикация</li></ol><span class="tl-case-link">Пример: журнал «Компас» ↗</span></a></article>
 <article class="tl-service tl-service-auto"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/">Боты и ИИ-агенты</a></h3><p>Ответы клиентам, заявки, отчёты и документы. Разберём процесс и выберем задачу для автоматизации.</p><a class="tl-service-link" href="/ii-avtomatizaciya/">Подобрать решение →</a></div><div class="tl-service-topics" aria-label="Задачи"><span>Заявки</span><span>Документы</span><span>Отчёты</span></div></article>
 <article class="tl-service tl-service-learn"><div class="tl-service-copy"><h3><a href="/obuchenie/">Обучение на ваших задачах</a></h3><p>От разовой настройки до личного сопровождения и занятий для команды.</p><a class="tl-service-link" href="/obuchenie/">Выбрать формат →</a></div><a class="tl-service-book" href="/knigi/#book3" aria-label="Книга «Промт-инженеринг для новичков»"><img src="/media/showcase/books/book3.webp" width="533" height="800" alt="Обложка книги Тимура Гуцева «Промт-инженеринг для новичков»" loading="lazy" decoding="async"></a></article>
 <article class="tl-service tl-service-trace"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/cifrovoj-sled/">Экосистема цифрового следа</a></h3><p>Сайт, журнал и площадки проекта — с общей структурой и связями между материалами.</p><a class="tl-service-link" href="/ii-avtomatizaciya/cifrovoj-sled/">Посмотреть состав →</a></div></article>
@@ -1117,8 +1239,8 @@ html body:has(>.tl-space) .pl-ic{
     <div class="tl-project-controls" hidden><button type="button" aria-label="Предыдущий проект" aria-controls="tl-project-list">←</button><button type="button" aria-label="Следующий проект" aria-controls="tl-project-list">→</button></div>
   </div>
   <ul class="tl-project-list" id="tl-project-list" tabindex="0" aria-label="Проекты TimLabs">
-    <li><article class="tl-project-card"><div class="tl-project-picture"><img src="/media/studio/project-kompas-960.webp" srcset="/media/studio/project-kompas-480.webp 480w, /media/studio/project-kompas-960.webp 960w" sizes="(max-width: 620px) 85vw, 560px" width="960" height="480" loading="lazy" decoding="async" alt="Журнал «Компас» и обложки его статей"></div><div class="tl-project-copy"><h3><a href="/journal/">Журнал «Компас»</a></h3><p>Статьи об автоматизации, работе и повседневной жизни.</p></div></article></li>
-    <li><article class="tl-project-card"><div class="tl-project-picture"><img src="/media/studio/project-office-960.webp" srcset="/media/studio/project-office-480.webp 480w, /media/studio/project-office-960.webp 960w" sizes="(max-width: 620px) 85vw, 560px" width="960" height="480" loading="lazy" decoding="async" alt="Карта офиса ИИ-агентов: отделы и связи между ними"></div><div class="tl-project-copy"><h3><a href="/zhivoj-ofis/">Офис агентов</a></h3><p>Показываю, как агенты работают над сайтом и журналом.</p></div></article></li>
+    <li><article class="tl-project-card"><div class="tl-project-picture tl-project-editorial"><img src="/media/paper/zhurnal-kompas-chai-u-okna-800.webp" width="800" height="1029" loading="lazy" decoding="async" alt="Открытый блокнот и чай у окна"></div><div class="tl-project-copy"><h3><a href="/journal/">Журнал «Компас»</a></h3><p>Статьи об автоматизации, работе и повседневной жизни.</p></div></article></li>
+    <li><article class="tl-project-card"><div class="tl-project-picture tl-project-office-new"><img src="/media/studio/office-links-960.webp" srcset="/media/studio/office-links-480.webp 480w, /media/studio/office-links-960.webp 960w" sizes="(max-width: 620px) 85vw, 560px" width="960" height="480" loading="lazy" decoding="async" alt="Соединённые модули из графита и стекла"></div><div class="tl-project-copy"><h3><a href="/zhivoj-ofis/">Офис агентов</a></h3><p>Показываю, как агенты работают над сайтом и журналом.</p></div></article></li>
     <li><article class="tl-project-card"><div class="tl-project-picture tl-project-book"><img src="/media/studio/book1-192.webp" alt="Путь Тима Рокетса. Я был здесь, чтобы вспомнить, кто Я" width="533" height="800" loading="lazy" decoding="async"><img src="/media/studio/book2-192.webp" alt="Духовное наследие поколения ПЕПСИ" width="533" height="800" loading="lazy" decoding="async"><img src="/media/studio/book3-192.webp" alt="Промт-инженеринг для новичков" width="533" height="800" loading="lazy" decoding="async"><img src="/media/studio/book4-192.webp" alt="Мемуары зерокодера" width="533" height="800" loading="lazy" decoding="async"><img src="/media/studio/book5-192.webp" alt="Лёгкий способ отказа от зависимостей: Революция сознания" width="533" height="800" loading="lazy" decoding="async"></div><div class="tl-project-copy"><h3><a href="/magazin/">Магазин TimLabs</a></h3><p>Печатные книги с автографом, обучение и услуги.</p></div></article></li>
   </ul>
 </div></section>
