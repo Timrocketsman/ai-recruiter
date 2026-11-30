@@ -988,6 +988,109 @@ body.tl-home-connected .tl-project-picture.tl-project-editorial img{object-posit
 }
 </style>
 <link rel="stylesheet" href="/assets/tl-studio-edition.598d7b6032eb.css">
+<style id="tl-home-coherence">
+/* The same blue and violet routes appear behind the work and around the examples. */
+body.tl-home-connected[data-rd]{
+  --rd-bg:var(--paper-2);--rd-ink:var(--ink);--rd-muted:var(--mute);
+  --rd-line:var(--line-2);--rd-accent:var(--tl-action-highlight,var(--accent));
+  --route-blue:#74aee4;--route-violet:#a18be2;--route-grid:#91afd0;
+  --home-surface:color-mix(in srgb,var(--paper-2) 88%,transparent);
+}
+:root:is([data-theme=light],.auto-light:not([data-theme=dark])) body.tl-home-connected[data-rd]{
+  --route-blue:#426a9d;--route-violet:#725aab;--route-grid:#7b93b8;
+}
+body.tl-home-connected[data-rd]>.tl-space[data-tone=still]{
+  background:
+    radial-gradient(ellipse 51% 57% at 95% 22%,color-mix(in srgb,var(--route-blue) 13%,transparent),transparent 90%),
+    radial-gradient(ellipse 45% 64% at 7% 65%,color-mix(in srgb,var(--route-violet) 11%,transparent),transparent 85%);
+}
+body.tl-home-connected[data-rd]>.tl-space[data-tone=still]::before{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(90deg,color-mix(in srgb,var(--route-grid) 13%,transparent) 1px,transparent 1px),
+    linear-gradient(color-mix(in srgb,var(--route-grid) 13%,transparent) 1px,transparent 1px);
+  background-size:54px 54px;
+  mask-image:radial-gradient(ellipse at 49% 54%,transparent 26%,#000 87%);
+}
+body.tl-home-connected[data-rd]>.tl-space[data-tone=still]::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(90deg,transparent,color-mix(in srgb,var(--route-blue) 55%,transparent)) 100% 20% / 34% 1px,
+    linear-gradient(color-mix(in srgb,var(--route-blue) 53%,transparent),transparent) calc(100% - 7vw) 20% / 1px 31%,
+    linear-gradient(90deg,color-mix(in srgb,var(--route-violet) 49%,transparent),transparent) 0 74% / 29% 1px,
+    linear-gradient(transparent,color-mix(in srgb,var(--route-violet) 49%,transparent)) 6vw 74% / 1px 33%;
+  background-repeat:no-repeat;
+}
+body.tl-home-connected[data-rd] :is(.rd-hero,.rd-gallery,.rd-case){background:transparent}
+body.tl-home-connected[data-rd] .rd-wrap{width:min(var(--wrap),calc(100% - 2 * var(--gut)))}
+body.tl-home-connected[data-rd] .rd-hero .rd-wrap{
+  gap:clamp(22px,4.1vw,60px);padding-block:clamp(25px,4.2vw,58px) clamp(19px,3vw,40px);
+}
+body.tl-home-connected[data-rd] .rd-hero h1{
+  color:var(--ink);max-width:17ch;font-size:clamp(35px,4.55vw,66px);margin-bottom:14px;
+}
+body.tl-home-connected[data-rd] .rd-hero h1 em{
+  font-family:var(--serif);font-weight:500;color:var(--rd-accent);
+}
+body.tl-home-connected[data-rd] .rd-hero p{margin:0}
+body.tl-home-connected[data-rd] .rd-primary{
+  background:var(--tl-action-bg);border-radius:10px;
+}
+.tl-routed-figure{
+  margin:0;overflow:hidden;border:1px solid var(--rd-line);border-radius:16px;
+  background:var(--home-surface);
+}
+.tl-routed-figure img{display:block;width:100%;aspect-ratio:3/2;height:auto;object-fit:cover}
+.tl-routed-figure figcaption{
+  display:flex;align-items:center;flex-wrap:wrap;gap:5px 9px;
+  padding:11px clamp(12px,1.9vw,23px);color:var(--rd-muted);font:550 12px/1.3 var(--sans)
+}
+.tl-routed-figure figcaption span[aria-hidden]{color:var(--rd-accent)}
+body.tl-home-connected #uslugi .tl-service-editorial .tl-service-actions{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin-top:auto}
+body.tl-home-connected #uslugi .tl-service-spread{background:var(--home-surface)}
+.tl-automation-examples{
+  list-style:none;padding:0;margin:clamp(12px,2vw,24px);border:1px solid var(--line-2);
+  border-radius:12px;overflow:hidden;background:var(--home-surface);
+}
+.tl-automation-examples li+li{border-top:1px solid var(--line)}
+.tl-automation-examples a{
+  display:grid;grid-template-columns:minmax(78px,.6fr) minmax(0,1.45fr) auto;align-items:center;
+  min-height:48px;gap:7px;padding:8px clamp(10px,1.3vw,17px);color:var(--ink);text-decoration:none;
+  font:550 clamp(12px,1.1vw,14px)/1.3 var(--sans);
+}
+.tl-automation-examples a span:not([aria-hidden]){font-weight:400;color:var(--mute)}
+.tl-automation-examples a:hover{background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.tl-automation-examples a:focus-visible{outline-offset:-3px}
+body.tl-home-connected[data-rd] .rd-gallery{padding-block:clamp(26px,3.5vw,46px)}
+body.tl-home-connected[data-rd] .rd-gallery h2,body.tl-home-connected[data-rd] .rd-case h2{
+  font-size:clamp(28px,3.6vw,53px);
+}
+body.tl-home-connected[data-rd] .rd-gallery .rd-head p{margin:7px 0 0;color:var(--rd-muted)}
+body.tl-home-connected[data-rd] .rd-nav button{background:var(--home-surface);width:44px;height:44px}
+body.tl-home-connected[data-rd] .rd-slider{padding-block:clamp(14px,2.2vw,27px) 12px}
+body.tl-home-connected[data-rd] .rd-slider li>a{
+  display:block;background:var(--home-surface);border:1px solid var(--rd-line);border-radius:15px;overflow:hidden;
+  padding-bottom:12px;
+}
+body.tl-home-connected[data-rd] .rd-slider :is(h3,p){padding-inline:clamp(12px,1.8vw,23px)}
+body.tl-home-connected[data-rd] .rd-slider img{border-radius:0}
+body.tl-home-connected[data-rd] .rd-slider li.rd-book img{background:var(--rd-bg)}
+body.tl-home-connected[data-rd] .rd-case{padding-block:clamp(27px,3.7vw,49px)}
+body.tl-home-connected[data-rd] .rd-case .rd-wrap{gap:clamp(20px,5vw,65px)}
+body.tl-home-connected[data-rd] #put .pp-tile img[src*="kompas-editorial"]{object-position:center 56%}
+@media(max-width:767px){
+  body.tl-home-connected[data-rd] .rd-hero .rd-wrap{grid-template-columns:1fr;gap:18px}
+  body.tl-home-connected[data-rd] .rd-hero h1{font-size:clamp(32px,8.2vw,52px)}
+  .tl-automation-examples{margin:0 15px 15px}
+}
+@media(max-width:380px){
+  .tl-automation-examples a{grid-template-columns:minmax(65px,.58fr) minmax(0,1.45fr) auto}
+  .tl-routed-figure figcaption{font-size:11px;gap:5px}
+}
+@media(forced-colors:active),print{
+  body.tl-home-connected[data-rd]>.tl-space[data-tone=still]{display:none}
+}
+</style>
 <!--tl-space-head-v1--><style id="tl-space-theme">/* TimLabs perspective drawing. Only the two drawing planes move. */
 body:has(>.tl-space){isolation:isolate}
 body:has(>.tl-space)::before{display:none}
@@ -1213,18 +1316,19 @@ html body:has(>.tl-space) .pl-ic{
     <a href="/magazin/">Магазин</a><a href="#svyaz" data-rd-action="brief_open">Обсудить задачу</a></div></details>
 </div></header>
 <main>
-<section class="rd-hero"><div class="rd-wrap"><div><h1>ИИ для заявок, документов и <em>журналов</em></h1><p>Я Тимур Гуцев. Помогаю командам разобрать рабочий процесс, передать повторяющиеся шаги ИИ и сохранить за человеком последнее решение.</p><div class="rd-actions"><a class="rd-primary" href="#svyaz" data-rd-action="brief_open">Обсудить задачу</a><a class="rd-secondary" href="#kompas-case" data-rd-action="case_open">Посмотреть работу</a></div></div>
-<figure class="rd-portrait"><img src="/media/studio/tim-portrait-850.webp" srcset="/media/studio/tim-portrait-480.webp 480w, /media/studio/tim-portrait-850.webp 850w" sizes="(max-width:700px) 100vw, 480px" width="850" height="1511" fetchpriority="high" alt="Тимур Гуцев, основатель TimLabs"><figcaption>Тимур Гуцев · основатель TimLabs</figcaption></figure></div></section><section class="tlg-sec" id="moi" data-graphite="arc" aria-labelledby="moi-h" style="max-width:none;width:100%;padding:0;margin-inline:0"><div class="rd-gallery"><div class="rd-head rd-wrap"><div><h2 id="moi-h">Мои <em>проекты</em></h2><!--tl-author-home--><p><a href="/ob-avtore/">Кто я и как работаю</a></p><!--/tl-author-home--></div><div class="rd-nav"><button type="button" aria-label="Предыдущий проект" aria-controls="tl-project-list">←</button><button type="button" aria-label="Следующий проект" aria-controls="tl-project-list">→</button></div></div><span id="tl-projects-h"></span><ul id="tl-project-list" class="rd-slider" tabindex="0" aria-label="Работы TimLabs"><li class=""><a href="/zhivoj-ofis/"><img loading="lazy" decoding="async" src="/media/studio/office-links-960.webp" width="960" height="480" alt="Соединённые модули, иллюстрация офиса агентов"><h3>Живой офис</h3><p>Открыть рабочую сводку агентов →</p></a></li><li class=""><a href="/journal/dukinskie-ozera/"><img loading="lazy" decoding="async" src="/media/covers/dukinskie-ozera.webp" width="960" height="480" alt="Рюкзак и треккинговые палки у каменистого ручья"><h3>Дуккинские озёра</h3><p>Прочитать материал «Компаса» →</p></a></li><li class="rd-book"><a href="/knigi/#book1"><img loading="lazy" decoding="async" src="/media/showcase/books/book1.webp" width="960" height="480" alt="Обложка книги «Путь Тима Рокетса»"><h3>Путь Тима Рокетса</h3><p>Открыть авторскую книгу →</p></a></li></ul></div></section><section id="kompas-case" class="rd-case"><div class="rd-wrap"><h2>Как мы обновили <em>«Компас»</em></h2><div><p>30 ноября 2026 года мы выпустили новые редакции 117 архивных статей. У каждой сохранился прежний адрес. Мы проверили тексты на открытом сайте и обе версии каждой обложки.</p><p>В статье о Дуккинских озёрах можно посмотреть, как оформлены маршрут, источники и вопросы перед поездкой.</p><div class="rd-links"><a href="/journal/dukinskie-ozera/">Открыть статью</a><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/#case-h">Разобрать пример</a></div></div></div></section>
-<!--tl-ai-v1--><section class="pp-sec tl-services" id="uslugi" aria-labelledby="uslugi-h"><div class="pp-wrap"><div class="pp-head"><div class="pp-ht"><h2 id="uslugi-h">От задачи — <em>к решению</em></h2><p>Автоматизация, собственный журнал и обучение команды. Выберите, с чего начать.</p></div></div>
+<section class="rd-hero"><div class="rd-wrap"><div><h1>Автоматизация бизнеса <em>с ИИ-агентами</em></h1><p>Я Тимур Гуцев. Связываю заявки, документы и публикации в рабочих процессах. ИИ берёт на себя повторяющиеся шаги, а человек проверяет результат.</p><div class="rd-actions"><a class="rd-primary" href="#svyaz" data-rd-action="brief_open">Обсудить задачу</a><a class="rd-secondary" href="#kompas-case" data-rd-action="case_open">Посмотреть работу</a></div></div>
+<figure class="tl-routed-figure"><img src="/media/studio/home-process-900.webp" srcset="/media/studio/home-process-480.webp 480w, /media/studio/home-process-900.webp 900w" sizes="(max-width:767px) calc(100vw - 32px), 530px" width="900" height="600" fetchpriority="high" decoding="async" alt="Три стеклянные линии сходятся в одном графитовом узле"><figcaption><span>Задача</span><span aria-hidden="true">→</span><span>Обработка ИИ</span><span aria-hidden="true">→</span><span>Проверка человеком</span></figcaption></figure></div></section>
+<!--tl-ai-v1--><section class="pp-sec tl-services" id="uslugi" aria-labelledby="uslugi-h"><div class="pp-wrap"><div class="pp-head"><div class="pp-ht"><h2 id="uslugi-h">Что можно <em>поручить ИИ</em></h2><p>Вот с каких задач можно начать и как встроить ИИ в работу команды.</p></div></div>
 <div class="tl-service-spread">
-<article class="tl-service tl-service-feature"><div class="tl-service-copy"><h3 id="b2b-h"><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Журнал под ключ</a></h3><p>Статьи по поисковому спросу, редакционная проверка и публикация на вашем сайте.</p><a class="tl-service-link" href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Как устроен запуск →</a></div><a class="tl-service-workflow" href="/journal/" aria-label="Посмотреть журнал «Компас»"><ol><li>Спрос</li><li>Редактура</li><li>Публикация</li></ol><span class="tl-case-link">Пример: журнал «Компас» ↗</span></a></article>
-<article class="tl-service tl-service-auto"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/">Боты и ИИ-агенты</a></h3><p>Ответы клиентам, заявки, отчёты и документы. Разберём процесс и выберем задачу для автоматизации.</p><a class="tl-service-link" href="/ii-avtomatizaciya/">Подобрать решение →</a></div><div class="tl-service-topics" aria-label="Задачи"><span>Заявки</span><span>Документы</span><span>Отчёты</span></div></article>
+<article class="tl-service tl-service-feature"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/">ИИ-агенты для рабочих задач</a></h3><p>Начинаю с одной повторяющейся задачи. Согласуем, что агент сделает сам и что проверит человек.</p><a class="tl-service-link" href="/ii-avtomatizaciya/">Подобрать решение →</a></div><ul class="tl-automation-examples" aria-label="Примеры автоматизации"><li><a href="/journal/proverka-zayavok-iz-telegram-bota/"><b>Заявки</b><span>Проверить данные клиента</span><span aria-hidden="true">↗</span></a></li><li><a href="/journal/kak-podgotovit-dokumenty-kompanii-dlya-ii-assistenta/"><b>Документы</b><span>Подготовить базу для ИИ</span><span aria-hidden="true">↗</span></a></li><li><a href="/journal/avtomatizatsiya-otchetov/"><b>Отчёты</b><span>Собрать цифры для проверки</span><span aria-hidden="true">↗</span></a></li></ul></article>
+<article class="tl-service tl-service-editorial"><div class="tl-service-copy"><h3 id="b2b-h"><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Журнал под ключ</a></h3><p>Статьи по поисковому спросу, редакционная проверка и публикация на вашем сайте.</p><div class="tl-service-actions"><a class="tl-service-link" href="/ii-avtomatizaciya/zhurnal-pod-klyuch/">Как устроен запуск →</a><a class="tl-service-link tl-service-secondary" href="/journal/">Читать «Компас» →</a></div></div></article>
 <article class="tl-service tl-service-learn"><div class="tl-service-copy"><h3><a href="/obuchenie/">Обучение на ваших задачах</a></h3><p>От разовой настройки до личного сопровождения и занятий для команды.</p><div class="tl-service-actions"><a class="tl-service-link" href="/obuchenie/">Выбрать формат →</a><a class="tl-service-link tl-service-secondary" href="/knigi/#book3">Книга по промтам →</a></div></div></article>
 <article class="tl-service tl-service-trace"><div class="tl-service-copy"><h3><a href="/ii-avtomatizaciya/cifrovoj-sled/">Экосистема цифрового следа</a></h3><p>Сайт, журнал и площадки проекта — с общей структурой и связями между материалами.</p><a class="tl-service-link" href="/ii-avtomatizaciya/cifrovoj-sled/">Посмотреть состав →</a></div></article>
-</div></div></section><!--/tl-ai-v1-->
+</div></div></section><!--/tl-ai-v1--><section class="tlg-sec" id="moi" data-graphite="arc" aria-labelledby="moi-h" style="max-width:none;width:100%;padding:0;margin-inline:0"><div class="rd-gallery"><div class="rd-head rd-wrap"><div><h2 id="moi-h">Как это <em>работает</em></h2><!--tl-author-home--><p><a href="/ob-avtore/">Кто я и как работаю</a></p><!--/tl-author-home--></div><div class="rd-nav"><button type="button" aria-label="Предыдущий проект" aria-controls="tl-project-list">←</button><button type="button" aria-label="Следующий проект" aria-controls="tl-project-list">→</button></div></div><span id="tl-projects-h"></span><ul id="tl-project-list" class="rd-slider" tabindex="0" aria-label="Работы TimLabs"><li class=""><a href="/zhivoj-ofis/"><img loading="lazy" decoding="async" src="/media/studio/office-links-960.webp" width="960" height="480" alt="Соединённые модули, иллюстрация офиса агентов"><h3>Живой офис</h3><p>Задачи, проверки и результаты агентов →</p></a></li><li class=""><a href="/journal/dukinskie-ozera/"><img loading="lazy" decoding="async" src="/media/covers/dukinskie-ozera.webp" width="960" height="480" alt="Рюкзак и треккинговые палки у каменистого ручья"><h3>Дуккинские озёра</h3><p>Пример обновлённой статьи «Компаса» →</p></a></li><li class="rd-book"><a href="/knigi/#book1"><img loading="lazy" decoding="async" src="/media/showcase/books/book1.webp" width="960" height="480" alt="Обложка книги «Путь Тима Рокетса»"><h3>Путь Тима Рокетса</h3><p>Открыть авторскую книгу →</p></a></li></ul></div></section><section id="kompas-case" class="rd-case"><div class="rd-wrap"><h2>Как мы обновили <em>«Компас»</em></h2><div><p>30 ноября 2026 года мы выпустили новые редакции 117 архивных статей. У каждой сохранился прежний адрес. Мы проверили тексты на открытом сайте и обе версии каждой обложки.</p><p>В статье о Дуккинских озёрах можно посмотреть, как оформлены маршрут, источники и вопросы перед поездкой.</p><div class="rd-links"><a href="/journal/dukinskie-ozera/">Открыть статью</a><a href="/ii-avtomatizaciya/zhurnal-pod-klyuch/#case-h">Разобрать пример</a></div></div></div></section>
+
 
 <section class="pp-sec" id="start" aria-labelledby="start-h"><div class="pp-wrap">
-<div class="pp-head"><div class="pp-ht"><h2 id="start-h">Что вы хотите <em>сделать?</em></h2><p>У каждого направления — своя страница и следующий шаг.</p></div></div>
+<div class="pp-head"><div class="pp-ht"><h2 id="start-h">Другие направления <em>TimLabs</em></h2></div></div>
 <nav class="pp-routes" aria-label="Направления TimLabs">
 <a href="/ii-avtomatizaciya/"><b>Автоматизировать работу</b><span>Боты, ИИ-агенты, отчёты и корпоративный журнал</span></a>
 <a href="/obuchenie/"><b>Научиться работать с ИИ</b><span>Разовая настройка, личное обучение и занятия для команды</span></a>
@@ -1235,7 +1339,7 @@ html body:has(>.tl-space) .pl-ic{
 </nav></div></section>
 <section class="pp-sec" id="put" aria-labelledby="put-h"><div class="pp-wrap">
   <div class="pp-head rv"><div class="pp-ht">
-    <h2 id="put-h">На каждом этапе — <em>проверенный</em> мастер</h2>
+    <h2 id="put-h">Мастера и <em>практики</em></h2>
     <p>Выберите направление: внутри мастера, которых я знаю лично, и статьи журнала по теме.</p></div></div>
   <div class="pp-bento">
     <article class="pp-tile t-a rv"><div class="ph"><picture><source srcset="/media/paper/podgotovka-k-rodam-doula-800.webp 800w, /media/paper/podgotovka-k-rodam-doula.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" type="image/webp"><img src="/media/paper/podgotovka-k-rodam-doula.webp" width="1600" height="2057" alt="Будущая мама перед родами: подготовка к родам и сопровождение беременности с доулой" loading="lazy" decoding="async"></picture></div><div class="bd">
@@ -1253,7 +1357,7 @@ html body:has(>.tl-space) .pl-ic{
       <p>Уединение, тишина и авторские маршруты: ретрит мастера Умаса у Железноводска и тайные тропы Кисловодска.</p>
       <div class="pp-tags"><a href="/retrit-otshelnik/">Ретрит «Отшельник»</a><a href="/ekskursii-kislovodsk/">Авторские экскурсии</a></div>
     </div></article>
-    <article class="pp-tile t-d rv"><div class="ph"><picture><source srcset="/media/paper/zhurnal-kompas-chai-u-okna-800.webp 800w, /media/paper/zhurnal-kompas-chai-u-okna.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" type="image/webp"><img src="/media/paper/zhurnal-kompas-chai-u-okna.webp" width="1600" height="2057" alt="Блокнот и травяной чай у окна с видом на горы — журнал «Компас»" loading="lazy" decoding="async"></picture></div><div class="bd">
+    <article class="pp-tile t-d rv"><div class="ph"><picture><source srcset="/media/studio/kompas-editorial-480.webp 480w, /media/studio/kompas-editorial-800.webp 800w" sizes="(max-width:767px) 100vw, 520px" type="image/webp"><img src="/media/studio/kompas-editorial-800.webp" width="800" height="450" loading="lazy" decoding="async" alt="Редакционные листы журнала «Компас»"></picture></div><div class="bd">
       <h3><a href="/journal/">Детство, эмоции и развитие</a></h3>
       <p>Журнал «Компас»: честные ответы про эмоции, самооценку, привычки и заботу о семье — простым языком.</p>
       <div class="pp-tags"><a href="/journal/kak-povysit-samootsenku/">Самооценка</a><a href="/journal/kak-spravitsya-so-stressom-i-trevogoy/">Стресс и тревога</a><a href="/journal/">Все статьи</a></div>

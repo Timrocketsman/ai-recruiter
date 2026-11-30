@@ -34,29 +34,15 @@
   </url>
   <url>
     <loc>https://timlabs.online/</loc>
-    <image:image><image:loc>https://timlabs.online/avatar.webp</image:loc><image:title>Тим — основатель TimLabs</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/paper/zhurnal-kompas-chai-u-okna-800.webp</image:loc><image:title>Открытый блокнот и чай у окна</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/studio/office-links-960.webp</image:loc><image:title>Соединённые модули из графита и стекла</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/studio/home-process-900.webp</image:loc><image:title>Три стеклянные линии сходятся в одном графитовом узле</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/studio/office-links-960.webp</image:loc><image:title>Соединённые модули, иллюстрация офиса агентов</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/dukinskie-ozera.webp</image:loc><image:title>Рюкзак и треккинговые палки у каменистого ручья</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/showcase/books/book1.webp</image:loc><image:title>Обложка книги «Путь Тима Рокетса»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/paper/podgotovka-k-rodam-doula.webp</image:loc><image:title>Будущая мама перед родами: подготовка к родам и сопровождение беременности с доулой</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/paper/massazh-na-domu-kislovodsk.webp</image:loc><image:title>Спокойный отдых на массажном столе: велнес-массаж на дому в Кисловодске</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/paper/retrit-zheleznovodsk-beshtau.webp</image:loc><image:title>Деревянный дом на склоне у Железноводска и гора Бештау — место для ретрита</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/paper/zhurnal-kompas-chai-u-okna.webp</image:loc><image:title>Блокнот и травяной чай у окна с видом на горы — журнал «Компас»</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/studio/kompas-editorial-800.webp</image:loc><image:title>Редакционные листы журнала «Компас»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/paper/provody-svecha.webp</image:loc><image:title>Свеча и сухие цветы на подоконнике — поддержка в трудный момент</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_6818540761_s.webp</image:loc><image:title>Обложка: Шёпот неба — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_6795121523_s.webp</image:loc><image:title>Обложка: Двойная спираль — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1896242595_s.webp</image:loc><image:title>Обложка: Разрыватель — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1885555133_s.webp</image:loc><image:title>Обложка: Шёлковый путь — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1884349219_s.webp</image:loc><image:title>Обложка: Настоящий клад — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1884060451_s.webp</image:loc><image:title>Обложка: Пыль на зеркалах — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1895317028_s.webp</image:loc><image:title>Обложка: ПРЕЛОМЛЕНИЕ — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/music/rel_1877660088_s.webp</image:loc><image:title>Обложка: Внутренний свет — Tim Rockets</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book1.webp</image:loc><image:title>Книга «Путь Тима Рокетса. Я был здесь, чтобы вспомнить, кто Я»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book2.webp</image:loc><image:title>Книга «Духовное наследие поколения ПЕПСИ»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book3.webp</image:loc><image:title>Книга «Промт-инженеринг для новичков»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book4.webp</image:loc><image:title>Книга «Мемуары зерокодера»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book5.webp</image:loc><image:title>Книга «Лёгкий способ отказа от зависимостей: Революция сознания»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book6.webp</image:loc><image:title>Книга «Архитектор судьбы»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/showcase/books/book7.webp</image:loc><image:title>Книга «Исповедь артиста. Эпизод I: Зажигание»</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/1-poleznuyu-privychku/</loc>
