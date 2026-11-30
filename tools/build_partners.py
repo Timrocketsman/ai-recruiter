@@ -166,6 +166,7 @@ sup{{color:var(--magenta);font-weight:700}}
     <span class="tlg-kicker">О наших партнёрах</span>
     <h1>Партнёры TimLabs</h1>
     <p>Мастера, которых я знаю лично и о чьей работе рассказываю. У каждого свои правила записи, стоимость мастер называет сам при обращении.</p>
+  <nav class="tl-partner-routes" aria-label="Выбрать мастера"><a href="/massage-kislovodsk/">Массаж MARAFDY</a><a href="/beremennost-i-rody/">Доула Мара</a><a href="/retrit-otshelnik/">Ретрит Умаса</a><a href="/bratstvo-1331/">Сообщество Рамагора</a><a href="/ekskursii-kislovodsk/">Экскурсии</a></nav>
   </header>
   <section class="tlg-sec" aria-labelledby="p-h">
     <div class="tlg-head rv"><h2 id="p-h">Мастера-партнёры</h2></div>
