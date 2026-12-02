@@ -39,6 +39,14 @@
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style id="timlabs-frame-guard">html.tl-framed body{display:none!important}</style>
 <script data-tl-frame="2">if(self!==top){document.documentElement.classList.add("tl-framed");try{top.location.replace(self.location.href)}catch(e){}}</script>
+<style id="edu-demo-layout">
+#primer-zayavki{scroll-margin-top:76px}#primer-zayavki .pp-wrap>p{max-width:65ch}
+.edu-demo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-block:18px 12px}
+.edu-demo>div,.edu-revision{padding:clamp(16px,2vw,24px);background:var(--paper-2);border:1px solid var(--line-2);border-radius:14px}
+#primer-zayavki :is(h3,blockquote){margin:0}#primer-zayavki blockquote{padding-block-start:8px;line-height:1.55}
+.edu-revision summary{cursor:pointer;font-weight:650;min-height:28px}.edu-revision[open] h3{margin-block-start:16px!important}
+.edu-booking{display:flex;align-items:center;flex-wrap:wrap;gap:12px 28px}.edu-booking p{max-width:44ch;margin:0}.edu-booking .pp-btn{max-width:100%;white-space:normal}
+</style>
 <!--tl-space-head-v1--><style id="tl-space-theme">/* TimLabs perspective drawing. Only the two drawing planes move. */
 body:has(>.tl-space){isolation:isolate}
 body:has(>.tl-space)::before{display:none}
@@ -251,7 +259,23 @@ html body:has(>.tl-space) .pl-ic{
   <nav class="crumb" aria-label="Хлебные крошки"><a href="/">ТимЛабс</a> › Обучение нейросетям</nav>
   <h1>Обучение нейросетям: от одной встречи до месяца</h1>
   <p class="pp-lead">Вы пишете нейросети вопрос и получаете вежливую воду. Я учу ставить ей задачу так, чтобы она делала работу: письма, тексты, разбор документов, таблицы. Учимся на ваших делах, а не на учебных примерах.</p>
-  <div class="pp-cta"><a class="pp-btn" href="#formaty">Выбрать формат</a><a class="pp-link" href="https://t.me/TimLabs_bot?start=edu_razbor" target="_blank" rel="noopener">Бесплатный разбор, 20–30 минут</a></div>
+  <div class="pp-cta"><a class="pp-btn" href="#primer-zayavki">Посмотреть пример встречи</a><a class="pp-link" href="#formaty">Все форматы</a><a class="pp-link" href="https://t.me/TimLabs_bot?start=edu_razbor" target="_blank" rel="noopener">Бесплатный разбор, 20–30 минут</a></div>
+</div></section>
+
+<section class="pp-sec" id="primer-zayavki" aria-labelledby="primer-title"><div class="pp-wrap">
+  <p class="ed-when">Учебный пример · Переписка с клиентом</p>
+  <h2 id="primer-title">Как ответить на заявку и не пообещать лишнего</h2>
+  <div class="edu-demo">
+    <div><h3>Заявка клиента</h3><blockquote>«Нужно сверстать каталог к пятнице. Сколько будет стоить?»</blockquote></div>
+    <div><h3>Первый черновик ИИ</h3><blockquote>«Успеем к пятнице. Стоимость — 15 000 ₽».</blockquote><p>Клиент ещё не сказал, сколько в каталоге страниц. Цену и срок нейросеть придумала.</p></div>
+  </div>
+  <details class="edu-revision"><summary>Посмотреть, как исправили ответ</summary>
+    <h3>Что меняем в запросе</h3><p>«Прежде чем назвать цену и срок, выясни объём каталога и готовы ли тексты и фотографии. Напиши клиенту короткий ответ».</p>
+    <h3>Что можно отправить</h3><blockquote>«Сколько страниц планируете? Тексты и фотографии уже собраны? Пришлите, пожалуйста, пример разворота. Посмотрю материалы и скажу, сколько будет стоить вёрстка и успеем ли к пятнице».</blockquote>
+  </details>
+  <p>На встрече вы принесёте три своих задачи. Вместе разберём ответы, а удачные запросы вы заберёте в памятке.</p>
+  <div class="edu-booking"><p><strong>Два часа онлайн · 9 900 ₽</strong><br>4 950 ₽ после согласования времени и 4 950 ₽ после занятия. На каждую оплату пришлю чек.</p>
+  <a class="pp-btn" href="https://t.me/TimLabs_bot?start=edu_nastroyka" target="_blank" rel="noopener">Записаться на встречу в Telegram</a></div>
 </div></section>
 
 <section class="pp-sec" id="formaty" aria-labelledby="formaty-h"><div class="pp-wrap">
@@ -263,7 +287,7 @@ html body:has(>.tl-space) .pl-ic{
   <p>К концу встречи нейросеть открыта у вас в браузере и уже делает три ваших дела: пишет письмо, разбирает документ, составляет план.</p>
   <ul class="ed-inc"><li>Подбираю сервисы, которые работают у вас без обходных путей</li><li>Собираем запросы под три ваши задачи</li><li>Памятка с этими запросами — после встречи</li></ul>
   <p class="ed-fit">Если нужно начать и не тратить месяц</p>
-  <div class="ed-buy"><b class="ed-price">9 900 ₽</b><a class="pp-btn" href="https://t.me/TimLabs_bot?start=edu_nastroyka" target="_blank" rel="noopener">Записаться</a></div>
+  <div class="ed-buy"><b class="ed-price">9 900 ₽</b><small>4 950 ₽ до занятия и 4 950 ₽ после</small><a class="pp-btn" href="https://t.me/TimLabs_bot?start=edu_nastroyka" target="_blank" rel="noopener">Записаться</a></div>
 </article>
 <article class="gcard ed-card rv" id="f-nedelya">
   <h3><a href="/obuchenie/nedelya/">Неделя-интенсив</a></h3>
