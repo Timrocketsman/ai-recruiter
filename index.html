@@ -1466,6 +1466,25 @@ html body:has(>.tl-space) .pl-ic{
   </div>
 </div></section>
 <footer class="pp-foot"><div class="pp-wrap">
+<style id="tl-readers-style">
+#tl-readers{max-width:42rem;margin:0 0 1.8rem;text-align:left;color:var(--ink);font:400 1rem/1.45 var(--sans)}
+#tl-readers dl{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:0 0 .6rem;padding:.9rem 0;border-block:1px solid var(--line)}
+#tl-readers dl div+div{padding-left:clamp(.65rem,3vw,2rem);border-left:1px solid var(--line)}
+#tl-readers dt{font-size:clamp(.85rem,2vw,1rem);color:var(--ink-2)}
+#tl-readers dd{margin:.2rem 0 0;font-size:clamp(1.7rem,4vw,2.4rem);font-weight:550;font-variant-numeric:tabular-nums;line-height:1.25}
+#tl-readers [data-live]::after{content:"";display:inline-block;width:.24em;height:.24em;border-radius:50%;margin-left:.3em;vertical-align:middle;background:var(--accent)}
+#tl-readers details{font-size:.875rem;color:var(--ink-2)}
+#tl-readers summary{cursor:pointer;width:fit-content;padding:.45rem 0;color:var(--accent)}
+#tl-readers summary:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style>
+<section id="tl-readers" aria-label="Посещаемость TimLabs" hidden>
+<dl><div><dt>Всего посетило</dt><dd id="tl-total">—</dd></div><div><dt>Сейчас на сайте</dt><dd id="tl-online">—</dd></div></dl>
+<details><summary>Как считаем посетителей</summary>
+<p>Яндекс Метрика считает уникальных посетителей с 18 августа 2026 года. <span id="tl-asof"></span></p>
+<p>Сейчас на сайте учитываем браузеры, в которых за последнюю минуту была видна страница TimLabs и было дано согласие на статистику. Несколько вкладок одного браузера считаем один раз. Число обновляется каждые 20 секунд.</p>
+<p>Для этого счётчик на минуту сохраняет случайный код в cookie и продлевает его, пока страница видна. Сам счётчик не хранит IP-адреса. Прочерк означает, что данные временно недоступны.</p>
+</details></section>
+
     <p><sup>*</sup> Instagram принадлежит компании Meta Platforms Inc., признанной в Российской Федерации экстремистской организацией; её деятельность на территории РФ запрещена.</p>
     <p class="cop">© 2026 ТимЛабс (TimLabs) · timlabs.online</p>
     <p><a href="/privacy/">Политика обработки данных</a> · <a href="/consent/">Согласие на обработку данных</a> · <a href="/terms/">Пользовательское соглашение</a> · <a href="#" id="tl-consent-settings">Настройки данных</a> · 16+</p>
