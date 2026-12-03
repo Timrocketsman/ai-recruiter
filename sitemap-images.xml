@@ -244,8 +244,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-poprosit-blizkogo-vyslushat-bez-sovetov.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-poprosit-blizkogo-vyslushat-bez-sovetov-800.webp</image:loc><image:title>Женщина рассказывает о своём дне, мужчина слушает за кухонным столом</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vernutsya-k-lichnomu-proektu-800.webp</image:loc><image:title>Иллюстрация к статье «Как вернуться к личному проекту после долгой паузы»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-pedagoga-800.webp</image:loc><image:title>Деревянные макеты домиков и листы с геометрическими фигурами</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-rebenka-800.webp</image:loc><image:title>Ящик с деревянными деталями конструктора рядом с низким детским стулом</image:title></image:image>
@@ -256,11 +256,11 @@
     <image:image><image:loc>https://timlabs.online/media/covers/spa-kislovodsk-800.webp</image:loc><image:title>Свёрнутое белое полотенце на каменном бортике бассейна</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kislovodsk-massazh-800.webp</image:loc><image:title>Массажный стол, застеленный светлой тканью, в комнате у окна</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kislovodsk-sanatoriy-kakoy-luchshe-800.webp</image:loc><image:title>Карта и блокнот на деревянной скамье, под ней пара обуви для прогулок</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-poprosit-blizkogo-vyslushat-bez-sovetov-800.webp</image:loc><image:title>Женщина рассказывает о своём дне, мужчина слушает за кухонным столом</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vyrazhat-emotsii-bez-konfliktov-800.webp</image:loc><image:title>Два стула по сторонам деревянного стола, в центре лежит лист</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/journal-cards/chuzhaya-otvetstvennost-800.webp</image:loc><image:title>Две керамические тарелки с речными камнями на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-podnyat-samootsenku-800.webp</image:loc><image:title>Рука придерживает карточку рядом с раскрытым конвертом и карандашом</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samootsenka-zhenschiny-800.webp</image:loc><image:title>Две чёрно-белые фотографии домов, карточки и карандаш на столе</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-perestat-sravnivat-sebya-s-drugimi-800.webp</image:loc><image:title>Настольная лампа и три листа с рисунками лампы на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vybrat-retrit-bez-telefona-800.webp</image:loc><image:title>Иллюстрация к статье «Как выбрать ретрит без телефона и о чём договориться до поездки»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/retrit-molchaniya-800.webp</image:loc><image:title>Круглые часы и пустой стул у деревянного стола</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/meditatsiya-retrit-800.webp</image:loc><image:title>Круглая подушка на деревянном полу у большого окна</image:title></image:image>
@@ -292,6 +292,11 @@
   <url>
     <loc>https://timlabs.online/journal/kadargavanskiy-kanon/</loc>
     <image:image><image:loc>https://timlabs.online/media/covers/kadargavanskiy-kanon.webp</image:loc><image:title>Камень и часть рюкзака на бумаге с условными линиями рельефа</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/journal/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam/</loc>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam.jpg</image:loc><image:title>Как автоматизировать еженедельный отчёт по заявкам в Google Таблицах</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/kak-dobratsya-do-medovyh-vodopadov-iz-ki/</loc>
@@ -1260,10 +1265,5 @@
   <url>
     <loc>https://timlabs.online/stihi/stih-na-zakaz/</loc>
     <image:image><image:loc>https://timlabs.online/media/showcase/poems/poem1690.webp</image:loc><image:title>Стихи на заказ по вашей истории: к празднику и в подарок</image:title></image:image>
-  </url>
-<url>
-    <loc>https://timlabs.online/journal/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam.jpg</image:loc><image:title>Как автоматизировать еженедельный отчёт по заявкам в Google Таблицах</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
   </url>
 </urlset>
