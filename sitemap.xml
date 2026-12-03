@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://timlabs.online/journal/spa-kislovodsk/</loc>
@@ -1016,7 +1016,7 @@
     <loc>https://timlabs.online/journal/kak-prazdniki-otdyhat/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
-<url><loc>https://timlabs.online/ob-avtore/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://timlabs.online/ob-avtore/</loc><lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/massazh-nog/</loc>
     <lastmod>2026-12-01</lastmod>
@@ -1186,5 +1186,9 @@
   <url>
     <loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+<url>
+    <loc>https://timlabs.online/journal/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>
