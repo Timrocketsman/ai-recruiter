@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
-  <defs>
-    <linearGradient id="r" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5fd1ff"/>
-      <stop offset=".5" stop-color="#e9f6ff"/>
-      <stop offset="1" stop-color="#b24ee8"/>
-    </linearGradient>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#4fb4f2"/>
-      <stop offset="1" stop-color="#8f6cf5"/>
-    </linearGradient>
-  </defs>
-  <rect width="180" height="180" fill="#000"/>
-  <circle cx="90" cy="90" r="57" fill="none" stroke="url(#r)" stroke-width="7" opacity=".28"/>
-  <circle cx="90" cy="90" r="57" fill="none" stroke="url(#r)" stroke-width="3"/>
-  <text x="90" y="101" text-anchor="middle" font-family="Onest,Inter,-apple-system,'Segoe UI',Roboto,Arial,sans-serif" font-weight="700" font-size="31" letter-spacing="-1.2"><tspan fill="#fff">Tim</tspan><tspan fill="url(#g)">Labs</tspan></text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64"><defs><linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#51d5ff"/><stop offset=".5" stop-color="#a6baff"/><stop offset="1" stop-color="#ee9bff"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#050710"/><path fill="url(#a)" d="M7 32C22 9 60 0 56 22 64 -4 24 5 7 32ZM57 32C42 55 4 64 8 42 0 68 40 59 57 32Z"/><path fill="#e2f5ff" d="M17 23Q17 18 22 18H47Q47 23 42 23H35V46H29V23Z"/></svg>
