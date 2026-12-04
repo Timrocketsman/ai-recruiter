@@ -1106,7 +1106,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/partners/umas_osoznanie/</loc>
-    <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-otpusk-kak-pobeg/cover.jpg</image:loc><image:title>Статьи об Умасе: отношения, эмоции, ответственность</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-pochemu-k-vecheru-net-sil/cover.jpg</image:loc><image:title>Статьи об Умасе: отношения, эмоции, ответственность</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-pochemu-k-vecheru-net-sil/cover.webp</image:loc><image:title>Умас во время разговора — к статье «Почему я каждый вечер прихожу домой без сил?»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-otpusk-kak-pobeg/cover.webp</image:loc><image:title>Умас во время разговора — к статье «Зачем ты на самом деле едешь в отпуск?»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-protiv-techeniya/cover.webp</image:loc><image:title>Умас во время разговора — к статье «Почему нельзя просто плыть по течению?»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-iz-chego-ty-sostoish/cover.webp</image:loc><image:title>Умас во время разговора — к статье «Почему тебе достались именно такие родители?»</image:title></image:image>
@@ -1209,6 +1210,10 @@
   <url>
     <loc>https://timlabs.online/partners/umas_osoznanie/sovet-otpusk-kak-pobeg/</loc>
     <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-otpusk-kak-pobeg/cover.jpg</image:loc><image:title>Умас во время разговора — к статье «Зачем ты на самом деле едешь в отпуск?»</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/partners/umas_osoznanie/sovet-pochemu-k-vecheru-net-sil/</loc>
+    <image:image><image:loc>https://timlabs.online/partners/umas_osoznanie/sovet-pochemu-k-vecheru-net-sil/cover.jpg</image:loc><image:title>Умас во время разговора — к статье «Почему я каждый вечер прихожу домой без сил?»</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/partners/umas_osoznanie/sovet-potentsial-podarok-ili-gruz/</loc>
