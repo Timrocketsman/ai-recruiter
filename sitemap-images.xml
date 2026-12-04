@@ -866,7 +866,7 @@
   <url>
     <loc>https://timlabs.online/partners/marafdy/</loc>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.jpg</image:loc><image:title>Два светлых кресла и круглый деревянный столик с закрытым блокнотом; изумрудные шторы, за окном зимний лес и горы.</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.jpg</image:loc><image:title>Светлый номер с деревянным полом, кроватью, столом и изумрудными шторами; за окном заснеженные горы.</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.webp</image:loc><image:title>Светлый номер с деревянным полом, кроватью, столом и изумрудными шторами; за окном заснеженные горы.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/dekabr-bez-sil/cover.webp</image:loc><image:title>Закрытый блокнот без надписей, свеча и хвойная ветка у окна с зимним горным пейзажем.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.jpg</image:loc><image:title>Окно номера с чашкой чая и пледом, за окном заснеженный парк и горы на закате</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/vechernyaya-progulka/cover.webp</image:loc><image:title>Пустая осенняя аллея с фонарями и скамейкой; вдали горы.</image:title></image:image>
@@ -1092,7 +1092,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/</loc>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.jpg</image:loc><image:title>Светлый номер с деревянным полом, кроватью, столом и изумрудными шторами; за окном заснеженные горы.</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.jpg</image:loc><image:title>Встреча с мастером в гостиничном номере: что согласовать заранее | MARAFDY</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.webp</image:loc><image:title>Светлый номер с деревянным полом, кроватью, столом и изумрудными шторами; за окном заснеженные горы.</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/zazhataya-chelyust/</loc>
