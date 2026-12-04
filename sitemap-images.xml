@@ -245,8 +245,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vernutsya-k-lichnomu-proektu-800.webp</image:loc><image:title>Иллюстрация к статье «Как вернуться к личному проекту после долгой паузы»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-pedagoga-800.webp</image:loc><image:title>Деревянные макеты домиков и листы с геометрическими фигурами</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-rebenka-800.webp</image:loc><image:title>Ящик с деревянными деталями конструктора рядом с низким детским стулом</image:title></image:image>
@@ -282,9 +282,9 @@
     <image:image><image:loc>https://timlabs.online/media/covers/kak-provesti-vyhodnye-s-polzoy-800.webp</image:loc><image:title>Сложенная светлая куртка и пара кроссовок на коврике у входа</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/5-nedel-uchitsya-i-odnu-nedelyu-otdyhat-800.webp</image:loc><image:title>Календарь на столе, пять деревянных меток в ряд и одна отдельно</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/vosstanovitsya-kak-pravilno-800.webp</image:loc><image:title>Открытая коробка с чайником и кружкой на стуле, за ней две закрытые коробки</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-proverit-protokol-vstrechi-sostavlennyy-neyrosetyu-800.webp</image:loc><image:title>Иллюстрация к статье «Как проверить протокол встречи, составленный нейросетью»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-proverit-chto-obnovlenie-doshlo-do-saita-800.webp</image:loc><image:title>Два отпечатка одной двери на деревянном столе, слева без ручки, справа с латунной ручкой</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/ruchnoe-podtverzhdenie-deystviy-ii-agenta-800.webp</image:loc><image:title>Иллюстрация к статье «Как организовать ручное подтверждение действий ИИ-агента»</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/irganayskoe-vodohranilische/</loc>
@@ -298,6 +298,11 @@
     <loc>https://timlabs.online/journal/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam/</loc>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam.jpg</image:loc><image:title>Как автоматизировать еженедельный отчёт по заявкам в Google Таблицах</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-avtomatizirovat-ezhenedelnyy-otchet-po-zayavkam-800.webp</image:loc><image:title>Ноутбук с таблицей и раскрытый блокнот с карандашом на деревянном столе</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/journal/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom/</loc>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom.jpg</image:loc><image:title>Как читать книгу с картинками вместе с ребёнком</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/kak-dobratsya-do-medovyh-vodopadov-iz-ki/</loc>
@@ -1275,10 +1280,5 @@
   <url>
     <loc>https://timlabs.online/stihi/stih-na-zakaz/</loc>
     <image:image><image:loc>https://timlabs.online/media/showcase/poems/poem1690.webp</image:loc><image:title>Стихи на заказ по вашей истории: к празднику и в подарок</image:title></image:image>
-  </url>
-<url>
-    <loc>https://timlabs.online/journal/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom.jpg</image:loc><image:title>Как читать книгу с картинками вместе с ребёнком</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
   </url>
 </urlset>
