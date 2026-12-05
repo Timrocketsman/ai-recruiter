@@ -245,8 +245,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske-800.webp</image:loc><image:title>Зубцы над каменными воротами Кисловодской крепости на фоне голубого неба</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vernutsya-k-lichnomu-proektu-800.webp</image:loc><image:title>Иллюстрация к статье «Как вернуться к личному проекту после долгой паузы»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-pedagoga-800.webp</image:loc><image:title>Деревянные макеты домиков и листы с геометрическими фигурами</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-rebenka-800.webp</image:loc><image:title>Ящик с деревянными деталями конструктора рядом с низким детским стулом</image:title></image:image>
@@ -272,11 +272,11 @@
     <image:image><image:loc>https://timlabs.online/media/covers/avtorskie-ekskursii-kislovodsk-800.webp</image:loc><image:title>Бинокль, туристические ботинки и сложенная карта на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/gora-elbrus-800.webp</image:loc><image:title>Две альпинистские кошки с ремнями на тёмном коврике</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/vodopad-beyradi-800.webp</image:loc><image:title>Походные ботинки у каменистого ручья</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/semeynoe-pravilo-ekrannogo-vremeni-v-vyhodnye-800.webp</image:loc><image:title>Два телефона в лотке рядом с накрытым обеденным столом</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/journal-cards/ozhidaniya-roditeley-i-zhelaniya-rebenka-800.webp</image:loc><image:title>Башенка из деревянного конструктора рядом с листом, на котором нарисован квадрат</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/doula-kakoe-obrazovanie-nuzhno-800.webp</image:loc><image:title>Стопка книг и тетрадь на пружине на столе в учебном классе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/doula-link-800.webp</image:loc><image:title>Ноутбук с веб-камерой на столе перед пустым креслом</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kakie-vitaminy-pit-posle-rodov-dlya-voss-800.webp</image:loc><image:title>Раскрытый блокнот, карандаш и лист со сгибом на светлом столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/chto-utochnit-pered-pokupkoy-abonementa-na-massazh-800.webp</image:loc><image:title>Карточки записи на деревянном столе рядом с массажной кушеткой</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-prazdniki-otdyhat-800.webp</image:loc><image:title>Открытый планер с вырезанными из бумаги фигурками и ключи рядом</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-provesti-vyhodnye-s-polzoy-800.webp</image:loc><image:title>Сложенная светлая куртка и пара кроссовок на коврике у входа</image:title></image:image>
@@ -498,6 +498,11 @@
     <loc>https://timlabs.online/journal/muzey-kosmonavtiki-v-kislovodske-kak-splanirovat-vizit/</loc>
     <image:image><image:loc>https://timlabs.online/media/covers/muzey-kosmonavtiki-v-kislovodske-kak-splanirovat-vizit.jpg</image:loc><image:title>Музей космонавтики в Кисловодске: как спланировать визит</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/muzey-kosmonavtiki-v-kislovodske-kak-splanirovat-vizit-800.webp</image:loc><image:title>Модель космической капсулы и раскрытый пустой блокнот на столе</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/journal/muzey-krepost-v-kislovodske/</loc>
+    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske.jpg</image:loc><image:title>Музей «Крепость» в Кисловодске — залы и экскурсии</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske-800.webp</image:loc><image:title>Зубцы над каменными воротами Кисловодской крепости на фоне голубого неба</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/muzhchina-samorazvitie/</loc>
@@ -1281,10 +1286,5 @@
   <url>
     <loc>https://timlabs.online/stihi/stih-na-zakaz/</loc>
     <image:image><image:loc>https://timlabs.online/media/showcase/poems/poem1690.webp</image:loc><image:title>Стихи на заказ по вашей истории: к празднику и в подарок</image:title></image:image>
-  </url>
-<url>
-    <loc>https://timlabs.online/journal/muzey-krepost-v-kislovodske/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske.jpg</image:loc><image:title>Музей «Крепость» в Кисловодске — залы и экскурсии</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske-800.webp</image:loc><image:title>Зубцы над каменными воротами Кисловодской крепости на фоне голубого неба</image:title></image:image>
   </url>
 </urlset>
