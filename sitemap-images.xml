@@ -245,8 +245,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske-800.webp</image:loc><image:title>Зубцы над каменными воротами Кисловодской крепости на фоне голубого неба</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii.webp</image:loc><image:title>Журнал «Компас»</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii-800.webp</image:loc><image:title>Женщина показывает девочку на старой фотографии с велосипедом, рядом готовят карточку для подписи</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-vernutsya-k-lichnomu-proektu-800.webp</image:loc><image:title>Иллюстрация к статье «Как вернуться к личному проекту после долгой паузы»</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-pedagoga-800.webp</image:loc><image:title>Деревянные макеты домиков и листы с геометрическими фигурами</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/samorazvitie-rebenka-800.webp</image:loc><image:title>Ящик с деревянными деталями конструктора рядом с низким детским стулом</image:title></image:image>
@@ -267,11 +267,11 @@
     <image:image><image:loc>https://timlabs.online/media/covers/meditatsiya-retrit-800.webp</image:loc><image:title>Круглая подушка на деревянном полу у большого окна</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/den-retrita-800.webp</image:loc><image:title>Деревянная скамья и плетёный коврик в комнате, открытой в сад</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/retrit-tsentr-800.webp</image:loc><image:title>Открытая дорожная сумка с одеждой, сложенное полотенце и бутылка</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/muzey-krepost-v-kislovodske-800.webp</image:loc><image:title>Зубцы над каменными воротами Кисловодской крепости на фоне голубого неба</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/muzey-kosmonavtiki-v-kislovodske-kak-splanirovat-vizit-800.webp</image:loc><image:title>Модель космической капсулы и раскрытый пустой блокнот на столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/korotkaya-progulka-v-kislovodske-za-chas-800.webp</image:loc><image:title>Развёрнутая карта парка и наручные часы лежат на камне у тропы</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/avtorskie-ekskursii-kislovodsk-800.webp</image:loc><image:title>Бинокль, туристические ботинки и сложенная карта на деревянном столе</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/gora-elbrus-800.webp</image:loc><image:title>Две альпинистские кошки с ремнями на тёмном коврике</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/vodopad-beyradi-800.webp</image:loc><image:title>Походные ботинки у каменистого ручья</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-chitat-knigu-s-kartinkami-vmeste-s-rebenkom-800.webp</image:loc><image:title>Ребёнок показывает взрослому лису на развороте книги</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/covers/semeynoe-pravilo-ekrannogo-vremeni-v-vyhodnye-800.webp</image:loc><image:title>Два телефона в лотке рядом с накрытым обеденным столом</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/media/journal-cards/ozhidaniya-roditeley-i-zhelaniya-rebenka-800.webp</image:loc><image:title>Башенка из деревянного конструктора рядом с листом, на котором нарисован квадрат</image:title></image:image>
@@ -340,6 +340,11 @@
   <url>
     <loc>https://timlabs.online/journal/kak-podnyat-samootsenku/</loc>
     <image:image><image:loc>https://timlabs.online/media/covers/kak-podnyat-samootsenku.webp</image:loc><image:title>Рука придерживает карточку рядом с раскрытым конвертом и карандашом</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://timlabs.online/journal/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii/</loc>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii.jpg</image:loc><image:title>Как подписать семейные фотографии с помощью ИИ</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii-800.webp</image:loc><image:title>Женщина показывает девочку на старой фотографии с велосипедом, рядом готовят карточку для подписи</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/journal/kak-poluchit-nalogovyy-vychet-za-vedenie/</loc>
@@ -870,7 +875,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/</loc>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.jpg</image:loc><image:title>Два светлых кресла и круглый деревянный столик с закрытым блокнотом; изумрудные шторы, за окном зимний лес и горы.</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.jpg</image:loc><image:title>Статьи MARAFDY: тело, массаж, восстановление</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.webp</image:loc><image:title>Два светлых кресла и круглый деревянный столик с закрытым блокнотом; изумрудные шторы, за окном зимний лес и горы.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/vyezd-v-nomer-zimoy/cover.webp</image:loc><image:title>Светлый номер с деревянным полом, кроватью, столом и изумрудными шторами; за окном заснеженные горы.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/dekabr-bez-sil/cover.webp</image:loc><image:title>Закрытый блокнот без надписей, свеча и хвойная ветка у окна с зимним горным пейзажем.</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/kislovodsk-zimoy/cover.jpg</image:loc><image:title>Окно номера с чашкой чая и пледом, за окном заснеженный парк и горы на закате</image:title></image:image>
@@ -909,7 +915,6 @@
     <image:image><image:loc>https://timlabs.online/partners/marafdy/massazh-posle-terrenkura/cover.webp</image:loc><image:title>Пара походных ботинок с распущенными шнурками на каменном полу у тёмно-зелёной стены в тёплом вечернем свете</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/massazh-na-domu/cover.webp</image:loc><image:title>Сложенный портативный массажный стол стоит у стены в комнате, рядом на стуле — стопка чистых сложенных простыней. Тёплый золотой свет сбоку, глубокий изумрудный фон, уходящий к угл</image:title></image:image>
     <image:image><image:loc>https://timlabs.online/partners/marafdy/kak-chasto-mozhno-delat-massazh/cover.webp</image:loc><image:title>Деревянный метроном на тёмной полке у изумрудной стены, тёплый золотой свет сбоку, длинная мягкая тень</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/apparatnyy-massazh/cover.webp</image:loc><image:title>Сложенные мягкие массажные перчатки на льняной салфетке на деревянном столе в тёплом вечернем свете</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/kak-chasto-mozhno-delat-massazh/</loc>
@@ -1048,7 +1053,8 @@
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/</loc>
-    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.jpg</image:loc><image:title>Два светлых кресла и круглый деревянный столик с закрытым блокнотом; изумрудные шторы, за окном зимний лес и горы.</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.jpg</image:loc><image:title>Первая встреча с MARAFDY: пять вопросов до выбора формата | MARAFDY</image:title></image:image>
+    <image:image><image:loc>https://timlabs.online/partners/marafdy/pervaya-vstrecha-voprosy/cover.webp</image:loc><image:title>Два светлых кресла и круглый деревянный столик с закрытым блокнотом; изумрудные шторы, за окном зимний лес и горы.</image:title></image:image>
   </url>
   <url>
     <loc>https://timlabs.online/partners/marafdy/plechi-u-ushey/</loc>
@@ -1286,10 +1292,5 @@
   <url>
     <loc>https://timlabs.online/stihi/stih-na-zakaz/</loc>
     <image:image><image:loc>https://timlabs.online/media/showcase/poems/poem1690.webp</image:loc><image:title>Стихи на заказ по вашей истории: к празднику и в подарок</image:title></image:image>
-  </url>
-<url>
-    <loc>https://timlabs.online/journal/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii/</loc>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii.jpg</image:loc><image:title>Как подписать семейные фотографии с помощью ИИ</image:title></image:image>
-    <image:image><image:loc>https://timlabs.online/media/covers/kak-podpisat-semeynye-fotografii-s-pomoshchyu-ii-800.webp</image:loc><image:title>Женщина показывает девочку на старой фотографии с велосипедом, рядом готовят карточку для подписи</image:title></image:image>
   </url>
 </urlset>
