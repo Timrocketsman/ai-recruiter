@@ -1,3 +1,11 @@
 *.pyc
 .gate_tmp.html
 __pycache__/
+
+# Keep local editorial material and backup copies out of Git.
+*.bak
+*.bak-*
+/SESSIONS.md
+/data/channel_audit_20261019.json
+/tools/brief_local_20261014.md
+/journal/.wtest_engine2
