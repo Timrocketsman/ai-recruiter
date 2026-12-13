@@ -1173,7 +1173,7 @@
 <section class="tl-sources"><h2>Источники</h2><ol><li id="source-1"><a data-editorial-source="true" href="https://www.healthychildren.org/english/family-life/media/pages/how-to-make-a-family-media-use-plan.aspx" rel="noopener">American Academy of Pediatrics. Как составить семейный медиаплан</a></li></ol></section>]]></content:encoded>
     </item>
     <item>
-      <title>Как проверить, что заявки из Telegram-бота сохраняются и доходят до ответственного</title>
+      <title>Как проверить, что заявки из Telegram-бота доходят</title>
       <link>https://timlabs.online/journal/proverka-zayavok-iz-telegram-bota/</link>
       <guid isPermaLink="true">https://timlabs.online/journal/proverka-zayavok-iz-telegram-bota/</guid>
       <pubDate>Thu, 19 Nov 2026 10:00:00 +0300</pubDate>
@@ -2165,7 +2165,7 @@
 <h2>Частые вопросы</h2><p><strong>ИИ-агент и чат-бот — одно и то же?</strong></p><p>Нет. Чат-бот отвечает на вопрос и на этом останавливается. Агент получает цель, сам проходит несколько шагов и присылает результат, иногда спустя часы.</p><p><strong>Нужно ли уметь программировать?</strong></p><p>Нет. Роль выбирается кнопкой, задача пишется обычными словами, агенту задание тоже ставится текстом.</p><p><strong>Чем ассистент отличается от простого чата с моделью?</strong></p><p>У ассистента заранее задана роль: он знает, что уточнить и в каком виде отдать результат, поэтому не нужно каждый раз писать длинное вступление.</p><p><strong>Можно ли верить ответам?</strong></p><p>Проверять нужно всегда. Агент и NotebookLM ставят ссылки на источники, и это упрощает проверку, но не отменяет её.</p><p><strong>С чего начать, если никогда не пробовал?</strong></p><p>С одной задачи, которую вы и так делаете каждую неделю. Сравните результат со своим и решите, где экономия времени настоящая.</p><p><strong>Можно ли собрать собственный офис из агентов?</strong></p><p>Можно, если у дела есть повторяющиеся процессы. Как устроен наш офис, видно на странице <a href="https://timlabs.online/zhivoj-ofis/">«Живой офис»</a>, а как собрать такой журнал под ключ, я рассказываю в разделе <a href="https://timlabs.online/ii-avtomatizaciya/">«ИИ-автоматизация»</a>.</p><p><strong>Что такое нейроагент и чем он отличается от нейросети?</strong></p><p>Нейросеть отвечает на вопрос. Нейроагент берёт задачу, сам ищет информацию, выполняет шаги и возвращает готовый результат. Это уровень выше простого чата с моделью.</p><p><strong>Где можно попробовать нейроагента в Telegram?</strong></p><p>В BrainAid собраны все три уровня: бот с нейросетями, ассистенты с готовыми файлами и агент, который пишет первым. Попробовать можно прямо в боте.</p>]]></content:encoded>
     </item>
     <item>
-      <title>Автоматизация Telegram-канала: как настроить расписание и проверку постов</title>
+      <title>Автоматизация Telegram-канала: отложенные посты или очередь</title>
       <link>https://timlabs.online/journal/avtomatizatsiya-telegram-kanala/</link>
       <guid isPermaLink="true">https://timlabs.online/journal/avtomatizatsiya-telegram-kanala/</guid>
       <pubDate>Sun, 04 Oct 2026 10:39:00 +0300</pubDate>
