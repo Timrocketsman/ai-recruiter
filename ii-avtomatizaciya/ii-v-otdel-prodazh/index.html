@@ -31,6 +31,46 @@
 .ed-faq details{border-bottom:1px solid var(--line);padding:14px 0}
 .ed-faq summary{cursor:pointer;font:600 17.5px/1.4 var(--sans);color:var(--ink);min-height:44px;display:flex;align-items:center}
 .ed-faq p{margin:10px 0 0;color:var(--ink-2);font-size:16px;max-width:65ch}}</style>
+<style>@layer tl-base,legacy;@layer legacy{
+#proverka-zayavki,#brief-zayavki{scroll-margin-top:88px}
+.sv-demo,.sv-brief{font:400 17px/1.5 var(--sans);color:var(--ink-2);overflow-wrap:anywhere}
+.sv-demo{padding-block:clamp(28px,5vw,72px)}
+.sv-demo [hidden],.sv-brief [hidden]{display:none!important}
+.sv-demo h2,.sv-brief h2{font:700 clamp(29px,4vw,50px)/1.08 var(--sans);letter-spacing:-.04em;color:var(--ink);max-width:24ch;margin:8px 0 24px;text-wrap:balance}
+.sv-demo h3{color:var(--ink);font:650 clamp(22px,2.2vw,28px)/1.18 var(--sans);letter-spacing:-.025em;margin:8px 0 16px}
+.sv-demo p,.sv-brief p{font:inherit;color:inherit;margin:0 0 16px;max-width:66ch}
+.sv-demo .sv-tag,.sv-brief .sv-tag{font:500 13px/1.5 var(--mono,monospace);letter-spacing:.045em;text-transform:uppercase;margin:0 0 8px;color:var(--ink-2)}
+.sv-demo-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.sv-trace{list-style:none;margin:0;padding:0}
+.sv-trace li{position:relative;padding:0 0 24px 30px}
+.sv-trace li:last-child{padding-bottom:4px}
+.sv-trace li:before{content:"";position:absolute;top:.44em;left:1px;block-size:12px;inline-size:12px;box-sizing:border-box;background:var(--ink);border-radius:50%}
+.sv-trace li:last-child:after{content:"";position:absolute;top:0;left:6px;width:2px;height:.3em;background:var(--line-2)}
+.sv-trace li:not(:last-child):after{content:"";position:absolute;top:calc(.44em + 16px);bottom:0;left:6px;width:2px;height:auto;background:var(--line-2)}
+.sv-trace li:last-child:before{background:transparent;border:2px solid var(--accent);box-shadow:0 0 0 5px var(--line)}
+.sv-trace b,.sv-quote strong{color:var(--ink)}
+.sv-trace b{display:block;margin-bottom:4px;font-size:19px}
+.sv-quote,.sv-answers{border:1px solid var(--line-2);border-radius:20px;padding:clamp(16px,2.5vw,30px);background:var(--bone)}
+.sv-quote strong{font:680 clamp(29px,3.2vw,44px)/1.2 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sv-demo .sv-note,.sv-brief .sv-note{font-size:15px;line-height:1.48;color:var(--ink-2)}
+.sv-demo button,.sv-brief button,.sv-brief select{font:550 16px/1.35 var(--sans);min-height:46px;cursor:pointer;border-radius:12px;border:1px solid var(--line-2);padding:10px 14px;color:var(--ink);background:var(--paper);max-width:100%;white-space:normal}
+.sv-demo button{margin:12px 0 0}
+.sv-demo :is(button,a),.sv-brief :is(button,select,a){scroll-margin-block:94px}
+.sv-brief #sv-tip{padding:2px 0 2px 16px;border-left:3px solid var(--accent);color:var(--ink);font-weight:500}
+.sv-brief #sv-info{color:var(--ink-2)}
+.sv-demo .sv-check{font:620 17px/1.4 var(--sans);color:var(--ink);display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:.22em;min-height:46px}
+.sv-demo :is(a,button):focus-visible,.sv-brief :is(select,button,a):focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.sv-inputs{display:grid;gap:16px;grid-template-columns:repeat(3,minmax(0,1fr));margin:20px 0}
+.sv-brief label{display:grid;gap:7px;font-weight:600;color:var(--ink);align-content:space-between;min-width:0}
+.sv-brief select{font-weight:400;width:100%;min-width:0}
+.sv-brief .sv-answers{max-width:72ch;margin-bottom:18px}
+.sv-brief #sv-text{user-select:text;white-space:pre-line;color:var(--ink);margin-bottom:12px}
+.sv-brief #sv-info{display:block;font-size:15px;line-height:1.45}
+.sv-brief #sv-info:not(:empty){margin-top:10px}
+@media(max-width:840px){.sv-demo-grid,.sv-inputs{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.sv-demo [data-result]:not([hidden]),.sv-answers:not([hidden]){animation:sv-enter .2s cubic-bezier(.23,1,.32,1)}}
+@keyframes sv-enter{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+}</style>
 <link rel="stylesheet" href="/assets/tl-paper.css?v=9a60cfe662">
 <link rel="stylesheet" href="/assets/tl-site.css?v=2b8ae8fabc">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="icon" type="image/png" sizes="120x120" href="/favicon-120x120.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -275,18 +315,41 @@ html body:has(>.tl-space) .pl-ic{
 <section class="ed-hero"><div class="pp-wrap">
   <nav class="crumb" aria-label="Хлебные крошки"><a href="/">ТимЛабс</a> › <a href="/ii-avtomatizaciya/">ИИ-автоматизация</a> › ИИ в отдел продаж</nav>
   <h1>ИИ в отдел продаж: заявка не ждёт до понедельника</h1>
-  <p class="pp-lead">Заявка пришла в пятницу в 19:40. Менеджер увидит её в понедельник, а клиент к тому времени уже купил у тех, кто ответил. ИИ отвечает в ту же минуту, задаёт уточняющие вопросы и кладёт менеджеру готовую заявку: кто, что нужно, когда удобно.</p>
-  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_sales_hero" target="_blank" rel="noopener">Обсудить задачу — бесплатно</a><a class="pp-link" href="#cena">Сколько стоит</a></div>
+  <p class="pp-lead">Клиент говорит, что оставил заявку. Менеджер её не видел. Покажу на примере нашего бота, как отличить потерянную заявку от пропавшего уведомления.</p>
+  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_sales_hero" target="_blank" rel="noopener">Обсудить задачу — бесплатно</a><a class="pp-link" href="#proverka-zayavki">Посмотреть пример</a><a class="pp-link" href="#cena">Сколько стоит</a></div>
+</div></section>
+
+
+<section id="proverka-zayavki" class="pp-sec sv-demo" aria-labelledby="case-h"><div class="pp-wrap">
+  <p class="sv-tag">Как работает TimLabs</p>
+  <h2 id="case-h">В чате пусто. Что стало с заявкой?</h2>
+  <div class="sv-demo-grid">
+    <ol class="sv-trace">
+      <li><b>Вы переходите с сайта в Telegram</b>Бот @TimLabs_bot спрашивает согласие, затем уточняет задачу. Пока вы не закончили анкету, заявки ещё нет.</li>
+      <li><b>Бот сохраняет ответы и выдаёт номер</b>За заявку отвечаю я, Тимур. В карточке вижу ваши ответы и срок следующего шага. Бот отправляет мне уведомление уже после сохранения заявки.</li>
+      <li>
+        <div aria-live="polite" aria-atomic="true">
+          <div data-result="unknown"><b>Telegram не подтвердил отправку</b>В списке обращений я вижу пометку о сбое. По номеру нахожу ответы и могу продолжить разговор в том же чате. Заново заполнять анкету не нужно.</div>
+          <div data-result="sent" hidden><b>Telegram подтвердил отправку</b>Я открываю карточку и отмечаю, что взял заявку в работу. Это отдельный шаг: отправленное уведомление не означает, что клиенту ответили.</div>
+        </div>
+        <button type="button" id="sv-switch" hidden>А если всё дошло?</button>
+      </li>
+    </ol>
+    <div class="sv-quote">
+      <p class="sv-tag">Разбор процесса</p>
+      <p><strong>от 15 000 ₽</strong></p>
+      <h3>Проверим путь одной заявки</h3>
+      <p>На консультации разберём, где осталась запись, кто получил уведомление и как проверить, что клиенту ответили. Встреча займёт до 90 минут.</p>
+      <p>Вы получите письменный план: что исправить первым, что автоматизировать и чем. Настройка бота и CRM в разбор не входит.</p>
+      <p class="sv-note">Первое обсуждение бесплатно. Платный разбор согласуем отдельно.</p>
+      <a class="sv-check" href="#brief-zayavki">Проверить, где теряются мои заявки</a>
+    </div>
+  </div>
 </div></section>
 
 <section class="pp-sec" aria-labelledby="does-h"><div class="pp-wrap">
   <div class="pp-head rv"><div class="pp-ht"><h2 id="does-h">Что берёт на себя ИИ</h2></div></div>
   <ul class="sv-list"><li>Принимает заявки с сайта, из Telegram и других мессенджеров в одно место.</li><li>Отвечает клиенту сразу и в любое время: цены, сроки, условия — из вашей базы знаний.</li><li>Задаёт уточняющие вопросы и собирает заявку целиком, чтобы менеджер не переспрашивал.</li><li>Передаёт заявку менеджеру в Telegram или в CRM и напоминает, если её никто не взял.</li><li>Сложный или спорный вопрос сразу отдаёт человеку, а не придумывает ответ.</li></ul>
-</div></section>
-
-<section class="pp-sec" aria-labelledby="case-h"><div class="pp-wrap">
-  <div class="pp-head rv"><div class="pp-ht"><h2 id="case-h">Как это работает у меня</h2></div></div>
-  <div class="sv-case"><p>Заявки с этого сайта принимает бот @TimLabs_bot. Он задаёт человеку несколько коротких вопросов о задаче и присылает мне готовую карточку с ответами. Я открываю разговор уже понимая, о чём он. Для отдела продаж собирается то же самое, только под ваши вопросы, ваш прайс и вашу CRM.</p></div>
 </div></section>
 
 <section class="pp-sec" id="cena" aria-labelledby="cena-h"><div class="pp-wrap">
@@ -313,9 +376,92 @@ html body:has(>.tl-space) .pl-ic{
   <ul class="sv-links"><li><a href="/ii-avtomatizaciya/chat-bot-dlya-biznesa/">Чат-бот для бизнеса, который отвечает по вашим правилам</a></li><li><a href="/ii-avtomatizaciya/ii-agenty/">ИИ-агенты, которые доводят задачу до конца</a></li><li><a href="/ii-avtomatizaciya/">Все направления ИИ-автоматизации</a></li></ul>
 </div></section>
 
-<section class="pp-close" aria-labelledby="close-h"><div class="pp-wrap">
-  <h2 id="close-h">Расскажите, что отнимает <em>время</em></h2>
-  <p>Напишите боту: он задаст несколько вопросов о задаче, а я вернусь с ответом, что из этого можно автоматизировать и с чего начать.</p>
+<section class="pp-close sv-brief" id="brief-zayavki" aria-labelledby="close-h"><div class="pp-wrap">
+  <p class="sv-note">Первое обсуждение бесплатно.</p>
+  <h2 id="close-h">Где <em>застряла</em> ваша заявка?</h2>
+  <p>Один пример, без имён и телефонов клиентов. Укажите источник заявки, получателя и что пошло не так.</p>
+  <div id="sv-builder" class="ym-hide-content" hidden>
+    <div class="sv-inputs">
+      <label for="sv-from">Откуда заявка?
+        <select id="sv-from" autocomplete="off"><option value="">Выберите источник</option><option>Форма на сайте</option><option>Бот в Telegram</option><option>Сообщение в чате</option><option>Звонок</option><option>Другой источник</option></select>
+      </label>
+      <label for="sv-to">Куда должна попасть?
+        <select id="sv-to" autocomplete="off"><option value="">Выберите получателя</option><option>Менеджеру в Telegram</option><option>В CRM</option><option>На почту</option><option>В таблицу</option><option>Пока не решили</option></select>
+      </label>
+      <label for="sv-issue">Что случилось?
+        <select id="sv-issue" autocomplete="off"><option value="">Выберите ситуацию</option><option>Нет записи о заявке</option><option>Нет уведомления</option><option>Заявка задвоилась</option><option>Неясно, кто отвечает</option><option>Клиент ждёт ответа</option><option>Хочу проверить весь путь</option></select>
+      </label>
+    </div>
+    <p id="sv-tip" role="status" hidden></p>
+    <div id="sv-output" class="sv-answers" hidden>
+      <p class="sv-tag">Текст для бота</p>
+      <p id="sv-text" tabindex="-1"></p>
+      <p class="sv-note">Отправить текст можно только вручную в чате.</p>
+      <button id="sv-copy" type="button">Скопировать текст</button>
+      <span id="sv-info" role="status"></span>
+    </div>
+    <p class="sv-note" id="sv-hint">Выберите три ответа, чтобы составить сообщение. Сайт сам его не отправит.</p>
+  </div>
+  <p class="sv-note">В боте сначала ознакомьтесь с условиями (18+). После согласия расскажите, чем занимаетесь. На вопрос о задаче вставьте текст или ответьте своими словами.</p>
+  <script>
+  (function(){
+    var section=document.getElementById('proverka-zayavki');
+    var swap=section.querySelector('#sv-switch');
+    var unknown=section.querySelector('[data-result="unknown"]');
+    var sent=section.querySelector('[data-result="sent"]');
+    swap.addEventListener('click',function(){
+      unknown.hidden=!unknown.hidden;
+      sent.hidden=!unknown.hidden;
+      swap.textContent=sent.hidden?'А если всё дошло?':'А если нет подтверждения?';
+    });
+    swap.hidden=false;
+    var box=document.getElementById('sv-builder'), fields=box.querySelectorAll('select');
+    var output=box.querySelector('#sv-output'), text=box.querySelector('#sv-text');
+    var hint=box.querySelector('#sv-hint'), copy=box.querySelector('#sv-copy'), info=box.querySelector('#sv-info');
+    var tip=box.querySelector('#sv-tip');
+    var checks=['',
+      'Сначала проверьте, получил ли клиент номер заявки. Если нет, проверьте, сохранилось ли обращение в исходном канале.',
+      'Найдите запись о заявке. Если она сохранилась, проверьте получателя и статус уведомления.',
+      'Сравните номера. Один номер в двух сообщениях может означать повтор уведомления, а не вторую заявку.',
+      'Проверьте, кому назначили заявку и к какому времени этот человек должен ответить.',
+      'Посмотрите время первого ответа человека. Автоматическое «Заявка принята» не заменяет ответ на вопрос.',
+      'Возьмите пример без личных данных и проследите путь от первого обращения до ответа менеджера.'
+    ];
+    var revision=0;
+    function update(){
+      revision++;
+      info.textContent='';
+      var a=fields[0].value,b=fields[1].value,c=fields[2].value;
+      var complete=Boolean(a&&b&&c);
+      text.textContent=complete?['Хочу обсудить разбор заявок.','Источник: '+a+'.','Получатель: '+b+'.','Ситуация: '+c+'.'].join('\n'):'';
+      output.hidden=!complete;
+      hint.hidden=complete;
+      tip.hidden=!complete;
+      tip.textContent=complete?checks[fields[2].selectedIndex]:'';
+    }
+    function manual(id){
+      if(revision!==id)return;
+      text.focus();
+      var range=document.createRange(), selection=window.getSelection();
+      range.selectNodeContents(text);
+      if(selection){selection.removeAllRanges();selection.addRange(range);}
+      info.textContent='Скопируйте выделенный текст вручную.';
+    }
+    copy.addEventListener('click',function(){
+      var id=revision;
+      if(output.hidden||!text.textContent)return;
+      try{
+        navigator.clipboard.writeText(text.textContent).then(function(){
+          if(revision===id)info.textContent='Скопировано. Вставьте текст в ответ на вопрос о задаче.';
+        },function(){manual(id);});
+      }catch(e){manual(id);}
+    });
+    for(var i=0;i<fields.length;i++)fields[i].addEventListener('change',update);
+    window.addEventListener('pageshow',update);
+    update();
+    box.hidden=false;
+  })();
+  </script>
   <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_sales_end" target="_blank" rel="noopener">Обсудить задачу в Telegram</a><a class="pp-link" href="/obuchenie/">Хочу научиться сам</a></div>
 </div></section>
 <footer class="pp-foot"><div class="pp-wrap"><p>© 2026 ТимЛабс (TimLabs), журнал «Компас» на timlabs.online</p><p><a href="/privacy/">Политика обработки данных</a> · <a href="/consent/">Согласие на обработку данных</a> · <a href="/terms/">Пользовательское соглашение</a> · <a href="#" id="tl-consent-settings">Настройки данных</a> · 16+</p><p>Владелец сайта: Гуцев Тимур Олегович (самозанятый), ИНН 460302385684, г. Краснодар, пр. Мира, 28 · <a href="mailto:timurgutsev@yandex.ru">timurgutsev@yandex.ru</a></p>  <p><a href="/journal/chastye-voprosy/">Частые вопросы — отдельной страницей</a></p></div>
