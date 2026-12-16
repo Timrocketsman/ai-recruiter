@@ -395,7 +395,7 @@ html body:has(>.tl-space) .pl-ic{
     <h1>ИИ-автоматизация рутины для людей и бизнеса</h1>
     <p class="lead">Я Тимур Гуцев, основатель TimLabs. Убираю рутину с помощью ИИ-агентов и ботов: разбираю вашу задачу, настраиваю помощников и запускаю решение. Работаю онлайн по всей России.</p>
     <div class="cta-row">
-      <a class="btn tg" href="https://t.me/TimLabs_bot?start=ai" target="_blank" rel="noopener">Обсудить задачу — бесплатно</a>
+      <a class="btn tg" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_hub_hero" target="_blank" rel="noopener">Обсудить задачу — бесплатно</a>
       <a class="btn" href="#stoimost">Стоимость</a>
     </div>
   </header>
@@ -497,7 +497,7 @@ html body:has(>.tl-space) .pl-ic{
     <h2>Обсудить вашу задачу</h2>
     <p>Напишите, какая задача отнимает у вас время. Я бесплатно подскажу, с чего начать.</p>
     <div class="cta-row" style="justify-content:center">
-      <a class="btn tg" href="https://t.me/TimLabs_bot?start=ai" target="_blank" rel="noopener">Обсудить задачу в Telegram</a>
+      <a class="btn tg" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_hub_end" target="_blank" rel="noopener">Обсудить задачу в Telegram</a>
       <a class="btn max" href="https://wa.me/79938917761" target="_blank" rel="noopener">Написать в WhatsApp</a>
     </div>
   </div>
@@ -558,6 +558,20 @@ body.tl-consent-lock{overflow:hidden}
 <!--tl-goals-v1--><script>/* цели Метрики: только после согласия (ym есть лишь после «Принять»), без личных данных */
 (function(){function g(id,p){try{if(typeof ym==='function')ym(111725024,'reachGoal',id,p||{page:location.pathname});}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+/* tl-b2b-v1 */
+if(typeof window.tlConsentAllowed!=='function'||window.tlConsentAllowed()!==true||window.__tlMetrikaRevoked)return;
+var route=a.getAttribute('data-tl-b2b');
+if(route){
+  var base='https://t.me/TimLabs_bot?start=ai',dest=base.slice(0,-2)+route;
+  if(!/^ai_(?:(?:hub|bot|footprint|agents|sales|content|assistant|reports|journal)_(?:hero|end)|sales_article)$/.test(route))return;
+  if(h!==base&&h!==dest)return;
+  a.setAttribute('href',dest);
+  setTimeout(function(){if(a.getAttribute('href')===dest)a.setAttribute('href',base);},0);
+  if(window.__tlMetrikaInitialized)g('b2b_click',{from:location.pathname,service:route.split('_')[1],slot:route.split('_')[2]});
+  return;
+}
+if(!window.__tlMetrikaInitialized)return;
+
  if(/wa\.me|whatsapp\.com/.test(h))g('wa_click');
  else if(/t\.me\/timlabs_journal/i.test(h))g('channel_click');
  else if(/t\.me\/TimLabs_bot/i.test(h))g('bot_click');
@@ -588,7 +602,6 @@ d.classList.toggle('on',ok()&&sc>.3&&sc<.97);}
 addEventListener('scroll',upd,{passive:true});addEventListener('click',function(){setTimeout(upd,80)});
 d.querySelector('.tld-x').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();try{sessionStorage.setItem('tl-donate-off','1')}catch(_){};d.classList.remove('on');});
 })();</script>
-<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="start=ai"]');if(!a)return;try{if(typeof ym==='function')ym(111725024,'reachGoal','b2b_click',{from:location.pathname});}catch(_){}});</script>
 <script id="tl-live-js">(function(){
   function pl(n){var a=Math.abs(n)%100,b=a%10;return (a>10&&a<15)?'статей':b===1?'статья':(b>1&&b<5)?'статьи':'статей'}
   function run(el,to,word){var from=parseInt(el.textContent,10)||0;if(from===to)return;var t0=performance.now();

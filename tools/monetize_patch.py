@@ -177,6 +177,45 @@ d.querySelector('.tld-x').addEventListener('click',function(e){e.preventDefault(
 })();</script>"""
 
 
+# The legacy rubric index only covers card-link, not modern pj-card pages.
+# Opt in at reviewed page boundaries. Do not reclassify the whole journal,
+# touch unmarked historical picker blocks, or rewrite editorial related links.
+def without_picker(html):
+    return ('<div class="eyebrow">ИИ-автоматизация</div>' in html and
+            ('<!--tl-b2b-article-v1-->' in html or '<!--tl-podbor-v1-->' not in html))
+
+
+# Reuse the one capture listener in tl-goals-v1. No additional persistence,
+# no personal URL arguments, and no second bot_click for the same gesture.
+B2B = r"""/* tl-b2b-v1 */
+if(typeof window.tlConsentAllowed!=='function'||window.tlConsentAllowed()!==true||window.__tlMetrikaRevoked)return;
+var route=a.getAttribute('data-tl-b2b');
+if(route){
+  var base='https://t.me/TimLabs_bot?start=ai',dest=base.slice(0,-2)+route;
+  if(!/^ai_(?:(?:hub|bot|footprint|agents|sales|content|assistant|reports|journal)_(?:hero|end)|sales_article)$/.test(route))return;
+  if(h!==base&&h!==dest)return;
+  a.setAttribute('href',dest);
+  setTimeout(function(){if(a.getAttribute('href')===dest)a.setAttribute('href',base);},0);
+  if(window.__tlMetrikaInitialized)g('b2b_click',{from:location.pathname,service:route.split('_')[1],slot:route.split('_')[2]});
+  return;
+}
+if(!window.__tlMetrikaInitialized)return;
+"""
+
+
+def b2b_goals(h):
+    if 'data-tl-b2b="' not in h or '/* tl-b2b-v1 */' in h:
+        return h
+    start = h.find('<!--tl-goals-v1-->')
+    end = h.find('</script>', start)
+    hook = "var h=a.getAttribute('href')||'';"
+    if (start < 0 or end < 0 or h.count('<!--tl-goals-v1-->') != 1
+            or h[start:end].count(hook) != 1 or "'b2b_click'" in h):
+        raise ValueError("Unexpected B2B goals handler")
+    pos = h.index(hook, start, end) + len(hook)
+    return h[:pos] + "\n" + B2B + h[pos:]
+
+
 def rubrics():
     t = open(os.path.join(ROOT, "journal/index.html"), encoding="utf-8").read()
     return dict((s, r) for r, s in re.findall(
@@ -597,7 +636,7 @@ def main():
                     h = h2
                     stats["related"] += 1
             # (27 сен, локальная) рубрика «ИИ-автоматизация» — не про мастеров: подбор не ставим, уже вставленный снимаем
-            if rub.get(slug) in NO_SVC_RUBRICS:
+            if rub.get(slug) in NO_SVC_RUBRICS or without_picker(h):
                 h2 = re.sub(r'<!--tl-podbor-v1--><section class="tlp" id="tl-podbor".*?</section>\s*', "", h, flags=re.S)
                 if h2 != h:
                     h = h2
@@ -689,6 +728,7 @@ def main():
         if "<!--tl-goals-v1-->" not in h:
             h = insert_before_body(h, GOALS)
             stats["goals"] += h != o
+        h = b2b_goals(h)
         if h != o:
             stats["files"] += 1
             if not DRY:

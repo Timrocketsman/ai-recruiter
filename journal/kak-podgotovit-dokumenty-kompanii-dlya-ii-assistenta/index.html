@@ -293,61 +293,7 @@ html body:has(>.tl-space) .pl-ic{
 <details><summary>Достаточно ли написать модели, какие документы закрыты?</summary><p>Я бы не принимал такое описание за проверку доступа. В рассмотренном подходе Microsoft личность пользователя участвует в фильтрации поиска. В своей реализации проверьте разрешения на учебных данных под разными тестовыми учётными записями.</p></details>
 <details><summary>Что делать с ответом без подтверждения в исходнике?</summary><p>Не передавайте его в работу. Сохраните вопрос и полученный ответ, затем проверьте действующую версию, извлечённый текст и найденные фрагменты. До разбора нельзя уверенно назначить одну причину расхождения.</p></details>
 </section>
-<!--tl-podbor-v1--><section class="tlp" id="tl-podbor" aria-labelledby="tlp-h" data-picker="compact">
-<h2 id="tlp-h">Подобрать мастера</h2>
-<p class="tlp-intro">Укажите, что вам нужно, и выберите удобный способ связи.</p>
-<fieldset><legend>Что важно сейчас?</legend><div class="tlp-ch">
-<label><input type="radio" name="tlp-what" value="беременность и роды"><span>Беременность и роды</span></label>
-<label><input type="radio" name="tlp-what" value="тело и восстановление"><span>Тело и восстановление</span></label>
-<label><input type="radio" name="tlp-what" value="ретрит или поездка по КМВ"><span>Ретрит или поездка по КМВ</span></label>
-<label><input type="radio" name="tlp-what" value="внутренняя опора и сообщество" aria-label="Внутренняя опора и сообщество"><span>Опора и сообщество</span></label>
-<label><input type="radio" name="tlp-what" value="другое"><span>Другое</span></label>
-</div></fieldset>
-<div class="tlp-selects">
-<label>Формат<select name="tlp-where">
-<option value="">Любой формат</option><option value="на месте, Кавминводы">Кавминводы</option>
-<option value="онлайн">Онлайн</option><option value="пока не знаю">Пока не знаю</option>
-</select></label>
-<label>Когда<select name="tlp-when">
-<option value="">Без срока</option><option value="в ближайшие дни">В ближайшие дни</option>
-<option value="в этом месяце">В этом месяце</option><option value="пока присматриваюсь">Присматриваюсь</option>
-</select></label>
-</div>
-<div class="tlp-go">
-<a class="tlp-main" data-tlp="wa" href="https://wa.me/79938917761" target="_blank" rel="noopener"><span>Написать в WhatsApp <span aria-hidden="true">↗</span></span></a>
-<a data-tlp="tg" href="https://t.me/TimLabs_bot?start=podbor" target="_blank" rel="noopener"><span>Telegram-бот</span></a>
-<a data-tlp="ask" href="https://t.me/TimLabs_bot?start=q" target="_blank" rel="noopener">Задать вопрос в Telegram</a>
-</div>
-<small>Ответы не сохраняются на сайте: они только складываются в текст сообщения, и вы сами решаете, отправлять ли его. Не указывайте диагнозы и сведения о здоровье. Подробнее — в <a href="/privacy/">политике обработки данных</a>. Практики мастеров носят велнес-характер и не являются медицинской помощью.</small>
-<script>(function(){
-  var box=document.getElementById('tl-podbor');
-  if(!box)return;
-  var wa=box.querySelector('[data-tlp="wa"]'), tg=box.querySelector('[data-tlp="tg"]');
-  if(!wa || !tg)return;
-  function update(){
-    var choices=Array.from(box.querySelectorAll('input[name="tlp-what"]'));
-    var topic=choices.findIndex(function(choice){return choice.checked;})+1;
-    var format=box.querySelector('[name="tlp-where"]'), timing=box.querySelector('[name="tlp-when"]');
-    var text=['Здравствуйте, Тим! Хочу подобрать мастера.'];
-    if(topic)text.push('Что важно: '+choices[topic-1].value+'.');
-    if(format.value)text.push('Формат: '+format.value+'.');
-    if(timing.value)text.push('Когда: '+timing.value+'.');
-    text.push('Нашёл(ла) вас на странице: '+location.origin+location.pathname);
-    wa.href='https://wa.me/79938917761?text='+encodeURIComponent(text.join('\n'));
-    tg.href='https://t.me/TimLabs_bot?start=podbor'+
-      (topic?'_w'+topic:'')+(format.selectedIndex?'_f'+format.selectedIndex:'')+
-      (timing.selectedIndex?'_t'+timing.selectedIndex:'');
-  }
-  box.addEventListener('change',update);
-  window.addEventListener('pageshow',update);
-  update();
-  box.addEventListener('click',function(event){
-    var link=event.target.closest&&event.target.closest('[data-tlp]');
-    if(!link)return;
-    try{if(typeof ym==='function')ym(111725024,'reachGoal','podbor_send',{via:link.getAttribute('data-tlp'),page:location.pathname});}catch(_){}
-  });
-})();</script>
-</section>
+<!--tl-b2b-article-v1-->
 
   <section class="related">
 <h2>Читайте также</h2>

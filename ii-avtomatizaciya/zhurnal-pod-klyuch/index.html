@@ -38,6 +38,34 @@
 <script data-tl-frame="2">if(self!==top){document.documentElement.classList.add("tl-framed");try{top.location.replace(self.location.href)}catch(e){}}</script>
 <link rel="stylesheet" href="/assets/tl-studio-edition.598d7b6032eb.css">
 <style>@layer tl-base,legacy;@layer legacy{.pp-top a[href="/#tl-podbor"]{display:none}}</style>
+<script type="text/javascript">window.tlStopMetrika = function () {
+  // Revocation never reloads the page or discards an unsent form.
+  window.__tlMetrikaRevoked = true;
+  if (window.__tlMetrikaInitialized && typeof window.ym === 'function') {
+    window.ym(111725024, 'destruct');
+    window.__tlMetrikaInitialized = false;
+  }
+};
+window.tlLoadMetrika = function () {
+  if (typeof window.tlConsentAllowed !== 'function' || !window.tlConsentAllowed() || window.__tlMetrikaRevoked) return;
+  function initialize() {
+    if (!window.tlConsentAllowed() || window.__tlMetrikaRevoked || window.__tlMetrikaInitialized) return;
+    window.__tlMetrikaInitialized = true;
+    window.ym(111725024, 'init', {ssr:true,webvisor:false,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+  }
+  if (window.__tlMetrikaSdkReady) { initialize(); return; }
+  if (window.__tlMetrikaLoaded) return;
+  window.__tlMetrikaLoaded = true;
+  // Unlike the previous bootstrap, no init is queued before the SDK arrives.
+  window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+  window.ym.l = +new Date();
+  var tag = document.createElement('script');
+  tag.async = true; tag.src = 'https://mc.yandex.ru/metrika/tag.js?id=111725024';
+  tag.onload = function () { window.__tlMetrikaSdkReady = true; initialize(); };
+  tag.onerror = function () { window.__tlMetrikaLoaded = false; };
+  document.head.appendChild(tag);
+};
+</script>
 <!--tl-space-head-v1--><style id="tl-space-theme">/* TimLabs perspective drawing. Only the two drawing planes move. */
 body:has(>.tl-space){isolation:isolate}
 body:has(>.tl-space)::before{display:none}
@@ -250,7 +278,7 @@ html body:has(>.tl-space) .pl-ic{
   <nav class="crumb" aria-label="Хлебные крошки"><a href="/">ТимЛабс</a> › <a href="/ii-avtomatizaciya/">ИИ-автоматизация</a> › Журнал под ключ</nav>
   <h1>Онлайн-журнал компании: корпоративный блог под ключ</h1>
   <p class="pp-lead">Запускаю корпоративный журнал на вашем сайте. Вы получите рубрики, план публикаций и первые материалы. С вашей командой я заранее согласую источники, редакторские правила и вопросы, которые требуют вашего решения.</p>
-  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" target="_blank" rel="noopener" data-rd-action="brief_open">Обсудить журнал</a><a class="pp-link" href="#cena">Сколько стоит</a></div>
+  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_journal_hero" target="_blank" rel="noopener" data-rd-action="brief_open">Обсудить журнал</a><a class="pp-link" href="#cena">Сколько стоит</a></div>
 </div></section><section class="pp-sec" aria-labelledby="case-h"><div class="pp-wrap">
   <div class="pp-head rv"><div class="pp-ht"><h2 id="case-h">Пример: журнал «Компас»</h2></div></div>
   <div class="sv-case"><p>«Компас» — собственный журнал TimLabs. 30 ноября 2026 года я обновил 117 статей, сохранил их адреса и проверил 234 варианта обложек. Редактор сверял факты и источники. Поисковикам сообщили об изменениях после проверки открытых страниц.</p><p><a href="/journal/dukinskie-ozera/" data-rd-action="case_open">Посмотреть готовую статью о Дуккинских озёрах</a> · <a href="/journal/">Открыть весь журнал</a></p><details><summary>Что изменилось в статье об озёрах</summary><p>Когда материал вышел 29 августа, он был озаглавлен «Дукинские озёра: как провести спокойный день у ледниковой воды». В новой редакции исправлено название. В новой версии я отдельно разбираю начало пешего пути, выбор озёр и проверки накануне выезда.</p><p><a href="/journal/dukinskie-ozera/#s4">Открыть раздел о подготовке</a></p></details></div>
@@ -292,7 +320,7 @@ html body:has(>.tl-space) .pl-ic{
 <section class="pp-close" aria-labelledby="close-h"><div class="pp-wrap">
   <h2 id="close-h">Расскажите, что отнимает <em>время</em></h2>
   <p>Напишите боту: он задаст несколько вопросов о задаче, а я вернусь с ответом, что из этого можно автоматизировать и с чего начать.</p>
-  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" target="_blank" rel="noopener" data-rd-action="brief_open">Обсудить задачу в Telegram</a><a class="pp-link" href="/obuchenie/">Хочу научиться сам</a></div>
+  <div class="pp-cta"><a class="pp-btn" href="https://t.me/TimLabs_bot?start=ai" data-tl-b2b="ai_journal_end" target="_blank" rel="noopener" data-rd-action="brief_open">Обсудить задачу в Telegram</a><a class="pp-link" href="/obuchenie/">Хочу научиться сам</a></div>
 </div></section>
 <footer class="pp-foot"><div class="pp-wrap"><p>© 2026 ТимЛабс (TimLabs), журнал «Компас» на timlabs.online</p><p><a href="/privacy/">Политика обработки данных</a> · <a href="/consent/">Согласие на обработку данных</a> · <a href="/terms/">Пользовательское соглашение</a> · <a href="#" id="tl-consent-settings">Настройки данных</a> · 16+</p><p>Владелец сайта: Гуцев Тимур Олегович (самозанятый), ИНН 460302385684, г. Краснодар, пр. Мира, 28 · <a href="mailto:timurgutsev@yandex.ru">timurgutsev@yandex.ru</a></p>  <p><a href="/journal/chastye-voprosy/">Частые вопросы — отдельной страницей</a></p></div>
   <!--tl-space-pref-v1--><button type="button" class="tl-space-control" aria-pressed="false" hidden>Пауза фонового движения</button><!--/tl-space-pref-v1--></footer>
@@ -323,6 +351,20 @@ d.querySelector('.tld-x').addEventListener('click',function(e){e.preventDefault(
 <!--tl-goals-v1--><script>/* цели Метрики: только после согласия (ym есть лишь после «Принять»), без личных данных */
 (function(){function g(id,p){try{if(typeof ym==='function')ym(111725024,'reachGoal',id,p||{page:location.pathname});}catch(e){}}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+/* tl-b2b-v1 */
+if(typeof window.tlConsentAllowed!=='function'||window.tlConsentAllowed()!==true||window.__tlMetrikaRevoked)return;
+var route=a.getAttribute('data-tl-b2b');
+if(route){
+  var base='https://t.me/TimLabs_bot?start=ai',dest=base.slice(0,-2)+route;
+  if(!/^ai_(?:(?:hub|bot|footprint|agents|sales|content|assistant|reports|journal)_(?:hero|end)|sales_article)$/.test(route))return;
+  if(h!==base&&h!==dest)return;
+  a.setAttribute('href',dest);
+  setTimeout(function(){if(a.getAttribute('href')===dest)a.setAttribute('href',base);},0);
+  if(window.__tlMetrikaInitialized)g('b2b_click',{from:location.pathname,service:route.split('_')[1],slot:route.split('_')[2]});
+  return;
+}
+if(!window.__tlMetrikaInitialized)return;
+
 if(/wa\.me|whatsapp\.com/.test(h))g('wa_click');
 else if(/t\.me\/timlabs_journal/i.test(h))g('channel_click');
 else if(/t\.me\/TimLabs_bot/i.test(h))g('bot_click');
