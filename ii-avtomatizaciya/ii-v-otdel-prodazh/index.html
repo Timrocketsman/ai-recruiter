@@ -53,6 +53,16 @@
 .sv-quote,.sv-answers{border:1px solid var(--line-2);border-radius:20px;padding:clamp(16px,2.5vw,30px);background:var(--bone)}
 .sv-quote strong{font:680 clamp(29px,3.2vw,44px)/1.2 var(--sans);letter-spacing:-.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
 .sv-demo .sv-note,.sv-brief .sv-note{font-size:15px;line-height:1.48;color:var(--ink-2)}
+.sv-example{border-block:1px solid var(--line-2);margin:4px 0 10px}
+.sv-example summary{cursor:pointer;padding:12px 0;min-height:44px;color:var(--ink);font-weight:620}
+.sv-example[open] summary{margin-bottom:8px}
+.sv-example summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sv-example dl{margin:0 0 16px;font-size:15.5px}
+.sv-example dt{margin:10px 0 2px;font-weight:650;color:var(--ink)}
+.sv-example dd{margin:0}
+.sv-price .sv-audit-price small{display:block;margin-top:5px;font-size:15px;color:var(--ink-2)}
+.sv-price .sv-audit-price b{white-space:nowrap}
+#cena:has(.sv-audit-price){scroll-margin-top:88px}
 .sv-demo button,.sv-brief button,.sv-brief select{font:550 16px/1.35 var(--sans);min-height:46px;cursor:pointer;border-radius:12px;border:1px solid var(--line-2);padding:10px 14px;color:var(--ink);background:var(--paper);max-width:100%;white-space:normal}
 .sv-demo button{margin:12px 0 0}
 .sv-demo :is(button,a),.sv-brief :is(button,select,a){scroll-margin-block:94px}
@@ -342,6 +352,18 @@ html body:has(>.tl-space) .pl-ic{
       <p>На консультации разберём, где осталась запись, кто получил уведомление и как проверить, что клиенту ответили. Встреча займёт до 90 минут.</p>
       <p>Вы получите письменный план: что исправить первым, что автоматизировать и чем. Настройка бота и CRM в разбор не входит.</p>
       <p class="sv-note">Первое обсуждение бесплатно. Платный разбор согласуем отдельно.</p>
+      <details class="sv-example">
+        <summary>Как выглядит письменный план</summary>
+        <p class="sv-note">Демонстрация на сценарии TimLabs, не результат клиента.</p>
+        <dl>
+          <dt>Что видно</dt>
+          <dd>У заявки есть номер и запись. Уведомление ещё ждёт отправки или Telegram не подтвердил её.</dd>
+          <dt>Что проверить первым</dt>
+          <dd>Открыть запись по номеру, сверить ответственного и статус уведомления.</dd>
+          <dt>Как проверить исправление</dt>
+          <dd>На тестовой заявке повторить отправку после подтверждённого сбоя. В списке остаётся одна заявка; если статус доставки неясен, сначала сверить чат, а не отправлять вслепую.</dd>
+        </dl>
+      </details>
       <a class="sv-check" href="#brief-zayavki">Проверить, где теряются мои заявки</a>
     </div>
   </div>
@@ -353,8 +375,9 @@ html body:has(>.tl-space) .pl-ic{
 </div></section>
 
 <section class="pp-sec" id="cena" aria-labelledby="cena-h"><div class="pp-wrap">
-  <div class="pp-head rv"><div class="pp-ht"><h2 id="cena-h">Сколько стоит</h2><p>Цены — ориентир «от», итог после бесплатного разбора задачи. Половина оплаты до начала, половина после сдачи, чек самозанятого на каждую оплату.</p></div></div>
-  <ul class="sv-price"><li><span>ИИ-бот для приёма заявок и ответов</span><b>от 150 000 ₽</b></li><li><span>ИИ-агент на воронку с интеграцией в CRM</span><b>от 350 000 ₽</b></li></ul>
+  <div class="pp-head rv"><div class="pp-ht"><h2 id="cena-h">Сколько стоит</h2><p>Первое обсуждение бесплатно и ни к чему не обязывает. Платный разбор и внедрение согласуем отдельно.</p></div></div>
+  <ul class="sv-price"><li class="sv-audit-price"><span>Разбор пути одной заявки<small>До 90 минут и письменный план. Настройка бота и CRM не входит.</small></span><b>от 15 000 ₽</b></li><li><span>ИИ-бот для приёма заявок и ответов</span><b>от 150 000 ₽</b></li><li><span>ИИ-агент на воронку с интеграцией в CRM</span><b>от 350 000 ₽</b></li></ul>
+  <p class="sv-note">Для внедрения цены указаны «от». Половина оплаты до начала, половина после сдачи, чек самозанятого на каждую оплату.</p>
   
   <p class="sv-note">Все услуги и цены — на странице <a href="/ii-avtomatizaciya/#stoimost">«ИИ-автоматизация»</a>. Не является публичной офертой.</p>
 </div></section>
