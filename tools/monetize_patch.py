@@ -203,9 +203,28 @@ if(!window.__tlMetrikaInitialized)return;
 """
 
 
-def b2b_goals(h):
-    if 'data-tl-b2b="' not in h or '/* tl-b2b-v1 */' in h:
+def sales_deep_link_base(h):
+    """Preserve functional Telegram routing on this one landing page."""
+    if 'data-tl-b2b="ai_sales_hero"' not in h:
         return h
+    base = 'href="https://t.me/TimLabs_bot?start=ai_sales_service"'
+    for slot in ("hero","end"):
+        if h.count(base+' data-tl-b2b="ai_sales_'+slot+'"') != 1:
+            raise ValueError("Unexpected sales functional links")
+    old = "var base='https://t.me/TimLabs_bot?start=ai',dest=base.slice(0,-2)+route;"
+    new = "var base='https://t.me/TimLabs_bot?start=ai_sales_service',dest='https://t.me/TimLabs_bot?start='+route;"
+    if h.count(old) == 0 and h.count(new) == 1:
+        return h
+    if h.count(old) != 1 or new in h:
+        raise ValueError("Unexpected sales B2B listener")
+    return h.replace(old,new,1)
+
+
+def b2b_goals(h):
+    if 'data-tl-b2b="' not in h:
+        return h
+    if '/* tl-b2b-v1 */' in h:
+        return sales_deep_link_base(h)
     start = h.find('<!--tl-goals-v1-->')
     end = h.find('</script>', start)
     hook = "var h=a.getAttribute('href')||'';"
@@ -213,7 +232,7 @@ def b2b_goals(h):
             or h[start:end].count(hook) != 1 or "'b2b_click'" in h):
         raise ValueError("Unexpected B2B goals handler")
     pos = h.index(hook, start, end) + len(hook)
-    return h[:pos] + "\n" + B2B + h[pos:]
+    return sales_deep_link_base(h[:pos] + "\n" + B2B + h[pos:])
 
 
 def rubrics():
