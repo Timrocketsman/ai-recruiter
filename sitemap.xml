@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://timlabs.online/journal/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://timlabs.online/journal/spa-kislovodsk/</loc>
@@ -461,7 +461,7 @@
     <loc>https://timlabs.online/journal/vidy-samorazvitiya/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
-  <url><loc>https://timlabs.online/beremennost-i-rody/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://timlabs.online/beremennost-i-rody/</loc><lastmod>2026-12-18</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://timlabs.online/telo-i-vosstanovlenie/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://timlabs.online/retrity-i-kmv/</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url>
@@ -1215,5 +1215,9 @@
 <url>
     <loc>https://timlabs.online/journal/kak-vezhlivo-otkazat-v-prosbe-esli-vy-uzhe-skazali-postarayu/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+<url>
+    <loc>https://timlabs.online/journal/semeynaya-istoriya-s-rebenkom/</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
